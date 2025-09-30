@@ -1,0 +1,77 @@
+# ⚙️ Add-on Preferences: Global Settings and Performance
+
+---
+
+The Add-on Preferences control global behavior, performance tuning, and debug features.
+
+**Menu Path**: `Edit` ▶ `Preferences` ▶ `Add-ons` ▶ `Auto CutSmart – Seamless JumpCuts`
+
+The settings are divided into two main sections: **Misc. Options ** and **Performance & Learning**.
+
+---
+
+## 1. Misc. Options Settings
+
+These options control how the addon interacts with your scene and resulting animation data.
+
+### Set Scene Motionblur Keyframes
+
+Inserts keyframes around detected jump frames to prevent harsh motion blur artifacts that occur when **other objects in the scene** snap to a new position.
+
+> [!WARNING]
+> This feature requires animating the Motion Blur Position value. It is only supported in **Blender 4.2+** for the Eevee engine, but works in Cycles on most versions.
+
+### Keep Bake Frames
+
+Controls how the animation is stored on the new duplicate cameras.
+
+* **Enabled:** Preserves keyframes on every frame, which allows for manual editing and enables the **F-Curve Decimation** tools (see section 3).
+* **Disabled (Recommended):** Converts keyframes to **samples**. This significantly reduces file size and optimizes performance, but the keyframes can no longer be edited manually in the Graph Editor.
+
+> [!TIP]
+> It is highly recommended to **disable** this option for file size and performance optimization unless you specifically need to use the Decimation tools.
+
+### Copy Child Hierarchy
+
+When enabled, the addon duplicates and re-parents any **child objects** (e.g., camera rigs, attachments, effects) attached to the original camera onto the two new duplicate cameras.
+
+> [!NOTE]
+> The duplicate process uses linked object data where possible, which helps keep the overall file size optimized.
+
+---
+
+## 2. Performance and Learning (Stage Weights)
+
+The addon uses a profiler that learns from past operations to improve the accuracy of the progress bar. This data is stored locally.
+
+### Keep Learning
+
+When enabled, the addon saves run data to a local file and recalculates internal coefficients. This improves the progress bar's estimation of how long each stage will take.
+
+> [!NOTE]
+> This feature requires several runs on different scene types to generate accurate estimates.
+
+### Max Run History
+
+Sets a limit on how many past runs the profiler can store. A value of $0$ stores an unlimited number of runs.
+
+### Use Default Progress Calculation Weights
+
+Forces the addon to ignore the learned coefficients and use the original, built-in weights for progress bar calculations.
+
+### Reset Learning Data
+
+Deletes all locally stored learning data. This may be necessary if the profiler's estimates become inaccurate after a major Blender update or machine transfer.
+
+> [!CAUTION]
+> This action is **permanent**.
+
+---
+
+## 2. Debug Tab
+
+See [Appendix: Developer & Debug](./7\)-Appendix-Developer-&-Debug) for information about the debug tab.
+
+---
+
+### Next page: → [5) Practical Tips & Troubleshooting](./5\)-Practical-Tips-&-Troubleshooting)
