@@ -1,0 +1,85 @@
+# 🛠️ Practical Tips & Troubleshooting
+
+---
+
+If you’re not getting the results you expect, this page covers practical advice and recommended fixes for common issues encountered while using the **Auto CutSmart Addon**.
+
+## 1. Common Problems and Solutions
+
+### 1) Too Many or Too Few Jumps Detected
+
+**Symptom:** The addon is either splitting at minor movements (too sensitive) or missing real cuts (not sensitive enough).
+
+**Solution:** Adjust the **Jump Cut Detection Thresholds** in the [Main Settings UI](./3\)-Main-Settings-and-UI).
+
+* **If too many jumps:** **Increase** the `Location` and/or `Rotation` thresholds slightly.
+* **If missed jumps:** **Decrease** the relevant threshold(s).
+
+> [!TIP]
+> **Use the Debug Output:** To skip trial and error, enable **Jump Detection Debug Output** in the [Add-on Preferences](./4\)-Add-on-Preferences) to see the exact difference values per frame.
+
+### 2) Blender Freezes or Crashes During Operation
+
+**Symptom:** Blender becomes unresponsive or crashes during the split process.
+
+**Solutions:**
+
+1.  **Reduce Stage Processing Size:** Lower the **Stage Buffer** values in the [Add-on Preferences](./4\)-Add-on-Preferences) (under **Stage Buffers**). Use small values like $1$ to $50$ to reduce the workload per timer tick.
+2.  **Optimize Data Handling:** Ensure **Keep Bake Frames** is **DISABLED** in the [Add-on Preferences](./4\)-Add-on-Preferences) if you don't plan to use decimation tools.
+3.  **Graph Editor Context:** If crashes happen during decimation, try manually opening a **Graph Editor** window *before* running the addon.
+
+### 3) Motion Blur Keyframes Not Appearing or Working
+
+**Symptom:** You enabled the Motion Blur setting, but the transition is still messy, or no keyframes appear.
+
+**Solutions:**
+
+1.  **Check Preference:** Double-check that **Set Scene Motionblur Keyframes** is enabled in the [Add-on Preferences](./4\)-Add-on-Preferences).
+2.  **Blender Version Limitation:** If you are using **Blender version 4.1 or less**, this feature is **not supported in the Eevee** render engine. You must upgrade to Blender 4.2+ or switch to Cycles.
+3.  **Action Name:** If the scene had no animation action before, the addon creates one named `SceneMotionBlurAction`.
+
+### 4) Marker or Camera Name Conflicts
+
+**Symptom:** The addon removes existing cameras or the new camera names conflict with other objects in your scene.
+
+**Solution:** Adjust the naming convention in the [Add-on Preferences](./4\)-Add-on-Preferences):
+
+* Use a clear **Custom Camera Name Prefix** (e.g., `Shot_Acs_`).
+* Switch between **Number** or **Letter** suffix type to prevent collisions.
+
+> [!NOTE]
+> Ensure markers are visible by checking **Timeline** ▶ **View** ▶ **Markers** in the Timeline editor.
+
+### 5) Graph Editor Errors During Decimation
+
+**Symptom:** Decimation fails with operator context errors, even if **Keep Bake Frames** is enabled.
+
+**Solution:**
+
+* Open a **Graph Editor** manually before using decimation controls.
+* If the issue persists, reduce the **Stage Buffer** values.
+
+> [!TIP]
+> You can run the decimation process again later manually once your scene is stable.
+
+### 6) Inaccurate Progress Bar
+
+**Symptom:** The progress bar jumps erratically or feels unresponsive, and estimates are wrong.
+
+**Solution:**
+
+* Enable **Keep Learning** in the [Add-on Preferences](./4\)-Add-on-Preferences) to improve future estimates. It requires several runs to gather enough data.
+* If the estimates suddenly become inaccurate (e.g., after a major Blender update), use **Reset Learning Data** in the Preferences.
+
+---
+
+## 2. Practical Tips for Best Results
+
+* **Start with conservative thresholds** — the defaults work well in most typical jump cuts.
+* **Always select a properly animated camera** — the addon requires the object to have animation data.
+* **Save before running** — for complex scenes, saving beforehand is a good safety measure.
+* **Keyframe Thresholds:** The detection thresholds are **keyframeable** (animatable). This allows you to set lower thresholds for a subtle cut and higher thresholds for a drastic one within the same camera animation. If keyframing, set the interpolation to **Constant**.
+
+---
+
+### Next page: → [Advanced: How The Split Works](./6\)-Advanced-How-The-Split-Works)
