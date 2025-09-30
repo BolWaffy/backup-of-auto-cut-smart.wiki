@@ -55,7 +55,7 @@ Your thresholds are likely **too low**, making the addon too sensitive.
 > **Increase** the values for **Location** or **Rotation** slightly to filter out subtle camera motion.
 
 > [!TIP]
-> **Avoid Trial and Error:** Enable the **Jump Detection Debug Output** for convenience. This displays the exact per-frame difference values, which helps you quickly find and set the best thresholds to get the job done faster. See [Advanced: How The Split Works](./6\)-Advanced-How-The-Split-Works) for details on the output.
+> **Avoid Trial and Error:** Enable **Jump Detection Debug Output** to quickly find the best thresholds. See [Advanced: How The Split Works](./6\)-Advanced-How-The-Split-Works) for details.
 
 ---
 
