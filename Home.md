@@ -1,0 +1,44 @@
+{COVER LOGO IMAGE}
+
+---
+
+# 📷 **Auto CutSmart – Seamless Jump Cuts Addon**
+
+## ✨ What is Auto CutSmart?
+
+**Auto CutSmart** is a **free Blender addon** that solves the problem of harsh motion blur artifacts that happen during a **jump cut** (a camera instantly moving to a new position between frames).
+
+Instead of a messy streak, the addon automatically manages the cut by splitting your animation across two dedicated cameras. This simple technique ensures Blender calculates motion blur correctly, giving you a clean, seamless transition.
+
+| Harsh Artifact (Before) | Seamless Cut (After) |
+| :---: | :---: |
+| {Image showing the harsh motion blur artifact during jump cut} | {Image showing the non-harsh motion blur artifact after using the addon} |
+
+---
+
+## 🚀 **Getting Started**
+
+If you’re brand new to Auto CutSmart, the best place to start is the **Quick Start Guide** which gets you up and running in minutes.
+
+Next Page: → [Installation](./1\)-Installation)
+
+Followed by: → [2) Quick Start Guide](./2\)-Quick-Start-Guide)
+
+---
+
+## 🧠 **The Simple Goal: How It Works**
+
+The addon's core job is to automate three complex steps:
+
+1.  **Detection:** It finds frames where the camera's movement (location or rotation) is greater than your set threshold.
+2.  **Splitting:** It duplicates your camera into a **Camera A** and **Camera B** and splits the animation segments between them.
+3.  **Switching:** It adds special **Timeline Markers** that automatically tell Blender to switch from Camera A to Camera B exactly at the cut frame, ensuring a perfect, motion-blur-free transition.
+
+---
+
+## Donate & Support
+
+This addon is developed by **BolWaffy** and maintained on GitHub. Your feedback and support are highly appreciated!
+
+* **Feedback & Bug Reports:** Use the official [GitHub Issue Tracker](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter/issues/new/choose).
+* **Support Development:** Support continued development via [Ko-fi](https://www.google.com/search?q=https://ko-fi/) or [Gumroad](https://www.google.com/search?q=https://gumroad/).
