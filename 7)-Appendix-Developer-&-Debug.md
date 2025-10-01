@@ -80,18 +80,3 @@ If you encounter critical errors:
 * **Feedback**: Please use the official [GitHub Issue Tracker](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter/issues/new/choose) for bug reports and suggestions.
 
 ---
-
-I have now revised and restructured all your wiki pages according to our plan, incorporating your request to keep the valuable attention-grabbing blockquotes.
-
-The manual now flows as follows:
-
-1.  **HOME**
-2.  **1) Installation**
-3.  **2) Quick Start Guide** (Old Quick Start, moved to start)
-4.  **3) Main Settings and UI** (Simplified Thresholds and Operation)
-5.  **4) Add-on Preferences** (Consolidated global settings, Naming, and Decimation)
-6.  **5) Practical Tips & Troubleshooting** (Main user support page)
-7.  **6) Advanced: How The Split Works** (Old Detection Works, moved to the end)
-8.  **7) Appendix: Developer & Debug** (Consolidated all hidden settings and resources)
-
-Let me know if you have any further refinements or would like me to review a specific section in more detail!
