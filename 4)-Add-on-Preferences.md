@@ -68,6 +68,24 @@ Deletes all locally stored learning data. This may be necessary if the profiler'
 
 ---
 
+## 3. Stage Buffering
+
+The addon processes animation data in small chunks (buffers) across several **modal timer ticks** to prevent Blender from freezing and to allow the operation to be cancelled. These settings control the size of those chunks.
+
+### Set Stage Buffer Options
+
+These sliders allow you to manually set the maximum number of items (frames, keyframes, etc.) processed per tick for each stage.
+
+* **Minimum (0):** Disables buffering for that specific stage, running it all at once. Only use this for very small scenes or if you are deliberately debugging performance.
+* **Smaller Values:** Reduces the chance of freezing but increases total run time.
+* **Larger Values:** Increases run speed but carries a higher risk of Blender freezing or crashing on complex scenes.
+
+> [!IMPORTANT]
+> If you experience Blender freezing or crashing during the split, **reduce** these buffer values. Start with small, non-zero numbers like `1` or `10`.
+
+
+---
+
 ## 2. Debug Tab
 
 See [Appendix: Developer & Debug](./7\)-Appendix-Developer-&-Debug) for information about the debug tab.
