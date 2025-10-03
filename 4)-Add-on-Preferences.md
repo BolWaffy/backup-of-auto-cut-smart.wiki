@@ -101,6 +101,20 @@ Enables logging for the jump detection process. Allows you to see the per-frame 
 ### FATAL Error Reporting:
 If enabled, when the addon encounters an unexpected and FATAL error, a window will pop-up asking you if you want to submit an report to the addons GitHub issue tracker. (See [Appendix: Developer & Debug](./7\)-Appendix-Developer-&-Debug) for more information on _Error Reporting_.)
 
+## 2. Log Print Options
+
+### Log Print Method:  
+
+Chooses where the _reprinted debug logs_ should be display.
+
+* **Info Panel _(recommended)_:** Logs appear in Blender’s Info Editor.
+* **Console:** Logs appear in the system’s console window.
+> [!TIP]
+> Info Panel is recommended for most users. The logs will appear in Blender’s Info Editor (found under Scripting interface).
+
+### Reprint Stored Logs:
+Reprints the logs stored from the start of the last ran _camera split_ operation.
+
 ---
 
 ### Next page: → [5) Practical Tips & Troubleshooting](./5\)-Practical-Tips-&-Troubleshooting)
