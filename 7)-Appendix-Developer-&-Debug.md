@@ -4,38 +4,7 @@
 
 This section is for advanced users who need to examine the addon's internal logic, profiling, or troubleshooting output.
 
-## 1. Debugging and Logging
-
-The addon provides robust logging features for in-depth diagnostics.
-
-### Enable Verbose Logging
-
-To see detailed logs for troubleshooting:
-
-1.  Go to **Edit** ▶ **Preferences** ▶ **Add-ons**.
-2.  Find **Auto CutSmart** and click the **Debug Tab**.
-3.  Enable **Enable Jump Detection Debug Output**.
-4.  Set your desired **Log Print Method** (Info Panel or Console).
-
-> [!TIP]
-> **Info Panel** is recommended. The logs will appear in Blender’s **Info Editor** (often found in the *Scripting* workspace).
-
-### Reprint Stored Logs
-
-Logs from the **last run only** are stored internally.
-
-* To view them again, go to the **Debug Tab** and click the **Reprint Stored Logs** button.
-
-### Interpreting Debug Output
-
-When debugging is active, the logs show a history of all evaluated keyframes.
-
-| Symbol Pattern | Interpretation |
-| :---- | :---- |
-| `■ == [Frame: #] == ■` | Keyframe is considered a **Jumpframe**. |
-| `○ xx [Frame: #] xx ○` | Keyframe is considered **NOT** a Jump Frame. |
-
-## 2. Developer Secret Mode
+## Developer Secret Mode
 
 These advanced settings are hidden by default and are only visible when the global Blender property `bpy.app.debug_value` is set to $20000$.
 
