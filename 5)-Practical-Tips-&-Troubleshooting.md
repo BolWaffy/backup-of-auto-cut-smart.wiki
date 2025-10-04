@@ -82,4 +82,40 @@ If you’re not getting the results you expect, this page covers practical advic
 
 ---
 
+## 3. Find Thresholds Fast
+
+The addon provides a fast and convenient way of find the best thresholds to use.
+
+### Enable Verbose Logging:
+
+To see detailed logs for troubleshooting:
+
+1.  Go to **Edit** ▶ **Preferences** ▶ **Add-ons**.
+2.  Find **Auto CutSmart** and click the **Debug Tab**.
+3.  Enable **Enable Jump Detection Debug Output**.
+4.  Set your desired **Log Print Method** (Info Panel or Console).
+
+> [!TIP]
+> **Info Panel** is recommended. The logs will appear in Blender’s **Info Editor** (found under the *Scripting* editor category).
+
+### Reprint Stored Logs:
+
+Logs from the **last run only** are stored internally.
+
+* To view them again, go to the **Debug Tab** and click the `Reprint Stored Logs` button.
+
+### Interpreting Debug Output:
+
+The reprinted logs will show all the evaluated keyframes. The leading symbols will tell you if the evaluated keyframe was considered a Jump frame or not:
+
+| Symbol Pattern | Interpretation |
+| :---- | :---- |
+| `■ == [Frame: #] == ■` | Keyframe is considered a **Jumpframe**. |
+| `○ xx [Frame: #] xx ○` | Keyframe is considered **NOT** a Jump Frame. |
+
+### Adjust Thresholds:
+Tune the detection thresholds based on the difference values reported in the logs.
+
+---
+
 ### Next page: → [Advanced: How The Split Works](./6\)-Advanced-How-The-Split-Works)
