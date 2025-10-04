@@ -114,8 +114,18 @@ The reprinted logs will show all the evaluated keyframes. The leading symbols wi
 | `○ xx [Frame: #] xx ○` | Keyframe is considered **NOT** a Jump Frame. |
 
 ### Adjust Thresholds:
+
 Tune the detection thresholds based on the difference values reported in the logs.
+
+Example Log Output:  
+***System Console:** (may look different depending on Operating System)*
+
+| System Console | Info Editor |
+| ----- | ----- |
+| ![System Output](https://github.com/user-attachments/assets/8828401b-6bc9-46a1-884c-52fd8f7f0ff6) | <img alt="Info Editor Output" src="https://github.com/user-attachments/assets/acf74879-ca51-4992-b119-35802ce0e34c" align="top" style="vertical-align: top;"> |
+
+
 
 ---
 
-### Next page: → [Advanced: How The Split Works](./6\)-Advanced-How-The-Split-Works)
+### Next page: → [Advanced: How The Split Works](http://./6\)-Advanced-How-The-Split-Works)
