@@ -38,10 +38,10 @@ The add-on’s internal learning system stores its dynamic performance data in a
 If you encounter critical errors:
 
 1.  Enable **FATAL Error Reporting** in the **Preferences** (Debug section).
-2.  When an error occurs, click the **Report Issue** button in the log output. This opens the GitHub issue tracker and pre-populates the report with diagnostic information.
+2.  When the addon encounters an unexpected and FATAL error, a window will pop-up asking you if you want to submit an report to the addons GitHub issue tracker. It will also ask if you want to save a log file to your computer so you can upload it to your GitHub issue ticket. 
 
 > [!IMPORTANT]
-> The system automatically redacts sensitive data (like local file paths) for your privacy. You will also be given a choice to opt out of including specific information before submission.
+> The system automatically redacts sensitive data (like local file paths) for your privacy. You will also be given a choice to opt out of including specific information before saving the log file to your computer.
 
 ### Final Resources
 
