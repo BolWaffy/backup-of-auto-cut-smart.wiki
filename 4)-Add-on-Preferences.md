@@ -2,18 +2,25 @@
 
 ---
 
+<img alt="Preferences-BLANK" src="https://github.com/user-attachments/assets/200aa424-95bb-4700-bc02-4197e54f3924" align="right" width="50%">
+
 The Add-on Preferences control global behavior, performance tuning, and debug features.
 
 **Menu Path**: `Edit` ▶ `Preferences` ▶ `Add-ons` ▶ `Auto CutSmart – Seamless JumpCuts`
 
-The settings are divided into two main sections: **Misc. Options ** and **Performance & Learning**.
+The settings are divided into two main sections: **Misc. Options** and **Performance & Learning**.
+
+<br clear="right">
 
 ---
+
 # Misc Options Tab:
 The MISC tab covers the add-on's core functionality, scene interaction, and progress bar learning options.
 
 
 ## 1. Miscellaneous Options
+
+<img alt="Preferences-Misc BLANK" src="https://github.com/user-attachments/assets/7639a07d-776a-4757-b24c-287e1d2e4585" align="right" width="50%">
 
 These options control how the addon interacts with your scene and resulting animation data.
 
@@ -41,9 +48,14 @@ When enabled, the addon duplicates and re-parents any **child objects** (e.g., c
 > [!NOTE]
 > The duplicate process uses linked object data where possible, which helps keep the overall file size optimized.
 
+<br clear="right">
+
 ---
 
 ## 2. Performance and Learning (Stage Weights)
+
+<img alt="Preferences-Misc STAGE WEIGHTS 2" src="https://github.com/user-attachments/assets/23a8dfd7-cbc6-4e46-a26c-b1cc07ac0757" align="right" width="50%">
+
 
 The addon uses a profiler that learns from past operations to improve the accuracy of the progress bar. This data is stored locally.
 
@@ -69,9 +81,14 @@ Deletes all locally stored learning data. This may be necessary if the profiler'
 > [!CAUTION]
 > This action is **permanent**.
 
+<br clear="right">
+
 ---
 
 ## 3. Stage Buffering
+
+<img alt="Preferences-Misc BUFFER" src="https://github.com/user-attachments/assets/0f16e515-a81c-414e-902f-eb0e225e192b" align="right" width="50%">
+
 
 The addon processes animation data in small chunks (buffers) across several **modal timer ticks** to prevent Blender from freezing and to allow the operation to be cancelled. These settings control the size of those chunks. (See [How The Split Works](./6\)-Advanced-How-The-Split-Works) for further information about _buffering_.)
 
@@ -86,7 +103,6 @@ Allows you to manually set the maximum number of items (frames, timeline markers
 > [!IMPORTANT]
 > If you experience Blender freezing or crashing during the split, **reduce** these buffer values. Start with small, non-zero numbers like `1` or `10`.
 
-
 ---
 
 # Debug Options Tab
@@ -95,13 +111,20 @@ The DEBUG tab contains settings for verbose logging, error management, and featu
 
 ## 1. Debug Options
 
+<img alt="Preferences-Debug BLANK" src="https://github.com/user-attachments/assets/79a27d85-ae9b-48f5-a565-02f5b5e24913" align="right" width="50%">
+
 ### Enable Jump Detection Debug Output:
 Enables logging for the jump detection process. Allows you to see the per-frame difference values. This makes it easier to find the best thresholds quickly and avoid trial and error.
 
 ### FATAL Error Reporting:
 If enabled, when the addon encounters an unexpected and FATAL error, a window will pop-up asking you if you want to submit an report to the addons GitHub issue tracker. (See [Appendix: Developer & Debug](./7\)-Appendix-Developer-&-Debug) for more information on _Error Reporting_.)
 
+<br clear="right">
+
 ## 2. Log Print Options
+
+<img alt="Preferences-Debug REPRINT LOG" src="https://github.com/user-attachments/assets/b2c9220d-e903-4477-95d4-bb577a2adb68" align="right" width="50%">
+
 
 ### Log Print Method:  
 
