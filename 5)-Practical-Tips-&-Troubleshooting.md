@@ -10,13 +10,13 @@ If you’re not getting the results you expect, this page covers practical advic
 
 **Symptom:** The addon is either splitting at minor movements (too sensitive) or missing real cuts (not sensitive enough).
 
-**Solution:** Adjust the **Jump Cut Detection Thresholds** in the [Main Settings UI](./3\)-Main-Settings-and-UI).
+**Solution:** Adjust the **Jump Cut Detection Thresholds** in the [Main Settings UI](./3\)-Main-Settings-and-UI#2-jump-cut-detection-thresholds).
 
 * **If too many jumps:** **Increase** the `Location` and/or `Rotation` thresholds slightly.
 * **If missed jumps:** **Decrease** the relevant threshold(s).
 
 > [!TIP]
-> **Use the Debug Output:** To skip trial and error, enable **Jump Detection Debug Output** in the [Add-on Preferences](./4\)-Add-on-Preferences) to see the exact difference values per frame.
+> **Use the Debug Output:** To skip trial and error, enable **Jump Detection Debug Output** in the [Add-on Preferences](./4\)-Add-on-Preferences#enable-jump-detection-debug-output) to see the exact difference values per frame. Also see [Find Thresholds Fast](./5\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast).
 
 ### 2) Blender Freezes or Crashes During Operation
 
@@ -24,8 +24,8 @@ If you’re not getting the results you expect, this page covers practical advic
 
 **Solutions:**
 
-1.  **Reduce Stage Processing Size:** Lower the **Stage Buffer** values in the [Add-on Preferences](./4\)-Add-on-Preferences) (under **Stage Buffers**). Use small values like $1$ to $50$ to reduce the workload per timer tick.
-2.  **Optimize Data Handling:** Ensure **Keep Bake Frames** is **DISABLED** in the [Add-on Preferences](./4\)-Add-on-Preferences) if you don't plan to use decimation tools.
+1.  **Reduce Stage Processing Size:** Lower the **Stage Buffer** values in the [Add-on Preferences](./4\)-Add-on-Preferences#3-stage-buffering) (under **Stage Buffers**). Use small values like $1$ to $50$ to reduce the workload per timer tick.
+2.  **Optimize Data Handling:** Ensure **Keep Bake Frames** is **DISABLED** in the [Add-on Preferences](./4\)-Add-on-Preferences#keep-bake-frames) if you don't plan to use decimation tools.
 3.  **Graph Editor Context:** If crashes happen during decimation, try manually opening a **Graph Editor** window *before* running the addon.
 
 ### 3) Motion Blur Keyframes Not Appearing or Working
@@ -34,7 +34,7 @@ If you’re not getting the results you expect, this page covers practical advic
 
 **Solutions:**
 
-1.  **Check Preference:** Double-check that **Set Scene Motionblur Keyframes** is enabled in the [Add-on Preferences](./4\)-Add-on-Preferences).
+1.  **Check Preference:** Double-check that **Set Scene Motionblur Keyframes** is enabled in the [Add-on Preferences](./4\)-Add-on-Preferences#set-scene-motionblur-keyframes).
 2.  **Blender Version Limitation:** If you are using **Blender version 4.1 or less**, this feature is **not supported in the Eevee** render engine. You must upgrade to Blender 4.2+ or switch to Cycles.
 3.  **Action Name:** If the scene had no animation action before, the addon creates one named `SceneMotionBlurAction`.
 
@@ -42,7 +42,7 @@ If you’re not getting the results you expect, this page covers practical advic
 
 **Symptom:** The addon removes existing cameras or the new camera names conflict with other objects in your scene.
 
-**Solution:** Adjust the naming convention in the [Add-on Preferences](./4\)-Add-on-Preferences):
+**Solution:** Adjust the naming convention in the [Duplicated Camera Naming panel](./3\)-Main-Settings-and-UI#3-duplicated-camera-naming):
 
 * Use a clear **Custom Camera Name Prefix** (e.g., `Shot_Acs_`).
 * Switch between **Number** or **Letter** suffix type to prevent collisions.
@@ -68,7 +68,7 @@ If you’re not getting the results you expect, this page covers practical advic
 
 **Solution:**
 
-* Enable **Keep Learning** in the [Add-on Preferences](./4\)-Add-on-Preferences) to improve future estimates. It requires several runs to gather enough data.
+* Enable **Keep Learning** in the [Add-on Preferences](./4\)-Add-on-Preferences#keep-learning) to improve future estimates. It requires several runs to gather enough data.
 * If the estimates suddenly become inaccurate (e.g., after a major Blender update), use **Reset Learning Data** in the Preferences.
 
 ---
