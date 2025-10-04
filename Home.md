@@ -12,7 +12,7 @@ Instead of a messy streak, the addon automatically manages the cut by splitting 
 
 | Harsh Artifact (Before) | Seamless Cut (After) |
 | :---: | :---: |
-| ![alt](https://www.blender.org/wp-content/uploads/2019/07/animation01.jpg) | ![alt](https://www.blender.org/wp-content/uploads/2019/07/animation01.jpg) |
+| ![Before image](https://github.com/user-attachments/assets/ecbd548a-ccaf-4e57-8587-1618d07c8540) | ![After image](https://github.com/user-attachments/assets/63b14d38-9130-4170-8167-66693c05daed) |
 
 ---
 
