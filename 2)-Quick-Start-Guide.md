@@ -8,7 +8,7 @@ This guide gets you from a keyframed camera to a seamless jump cut in four simpl
 
 Before running the split, ensure the following conditions are met:
 
-* **Installation:** The addon must be installed and enabled. If not, follow the [1) Installation](./1\)-Installation) page.
+* **Installation:** The addon must be installed and enabled. If not, follow the [Installation](./1\)-Installation) page.
 * **Camera Selected:** You must **select a single camera** in your scene that already has animation keyframes on it.
 
 ## 2. The 4-Step Workflow
@@ -55,7 +55,7 @@ Your thresholds are likely **too low**, making the addon too sensitive.
 > **Increase** the values for **Location** or **Rotation** slightly to filter out subtle camera motion.
 
 > [!TIP]
-> **Avoid Trial and Error:** Enable **Jump Detection Debug Output** to quickly find the best thresholds. See [Advanced: How The Split Works](./6\)-Advanced-How-The-Split-Works) for details.
+> **Avoid Trial and Error:** Enable **Jump Detection Debug Output** to quickly find the best thresholds. See [Find Thresholds Fast](https://github.com/BolWaffy/Auto-CutSmart-Seamless-JumpCuts/wiki/5\)-Practical-Tips-&-Troubleshooting#:~:text=to%20Constant.-,3.%20Find%20Thresholds%20Fast,-The%20addon%20provides) for details.
 
 ---
 
