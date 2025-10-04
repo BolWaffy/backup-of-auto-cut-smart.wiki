@@ -22,7 +22,10 @@ If you’re brand new to Auto CutSmart, the best place to start is the **Quick S
 
 Next Page: → [Installation](./1\)-Installation)
 
-Followed by: → [2) Quick Start Guide](./2\)-Quick-Start-Guide)
+Followed by: → [Quick Start Guide](./2\)-Quick-Start-Guide)
+
+You can also watch the [Full Walkthrough Tutorial on YouTube](https://youtu.be/0FEZ09vCKDM?si=F6G-guGot9T_jbJC).
+
 
 ---
 
