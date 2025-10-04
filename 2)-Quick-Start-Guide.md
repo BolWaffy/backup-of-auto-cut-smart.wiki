@@ -44,18 +44,18 @@ The minimum focal length change (in millimeters) for perspective cameras. (Defau
 
 **If the addon misses a jump cut:**
 Your thresholds are likely **too high**.
-
-> [!TIP]
-> **Decrease** the relevant threshold slightly. If the camera rotated but didn't move, only decrease **Rotation**.
+* **Decrease** the relevant threshold slightly. If the camera rotated but didn't move, only decrease **Rotation**.
+<br>
 
 **If the addon splits at a minor movement (false positive):**
 Your thresholds are likely **too low**, making the addon too sensitive.
 
-> [!WARNING]
-> **Increase** the values for **Location** or **Rotation** slightly to filter out subtle camera motion.
+* **Increase** the values for **Location** or **Rotation** slightly to filter out subtle camera motion.
 
 > [!TIP]
-> **Avoid Trial and Error:** Enable **Jump Detection Debug Output** to quickly find the best thresholds. See [Find Thresholds Fast](https://github.com/BolWaffy/Auto-CutSmart-Seamless-JumpCuts/wiki/5\)-Practical-Tips-&-Troubleshooting#:~:text=to%20Constant.-,3.%20Find%20Thresholds%20Fast,-The%20addon%20provides) for details.
+> **Avoid Trial and Error:** Enable **Jump Detection Debug Output** to quickly find the best thresholds. See [Find Thresholds Fast](./5\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast) for details.
+
+
 
 ---
 
