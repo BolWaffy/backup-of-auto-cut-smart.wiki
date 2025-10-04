@@ -73,8 +73,7 @@ This means the addon is ignoring real cuts.
 * Your thresholds are likely **too high**. Decrease the relevant value for the property that changed. If the camera rotated but didn't move, only decrease **Rotation**.
 
 > [!TIP]
-> Enable **Jump Detection Debug Output** to see the per-frame difference values. This makes it easier to find the best thresholds quickly and avoid trial and error. For more details, check [Add-on Preferences](./4\)-Add-on-Preferences).
-
+> Enable **Jump Detection Debug Output** to see the per-frame difference values. This makes it easier to find the best thresholds quickly and avoid trial and error. For more details, check [Find Thresholds Fast](./5\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast).
 <br clear="right">
 <br>
 
