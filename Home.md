@@ -12,7 +12,7 @@ Instead of a messy streak, the addon automatically manages the cut by splitting 
 
 | Harsh Artifact (Before) | Seamless Cut (After) |
 | :---: | :---: |
-| {Image showing the harsh motion blur artifact during jump cut} | {Image showing the non-harsh motion blur artifact after using the addon} |
+| ![alt](https://www.blender.org/wp-content/uploads/2019/07/animation01.jpg) | ![alt](https://www.blender.org/wp-content/uploads/2019/07/animation01.jpg) |
 
 ---
 
