@@ -62,7 +62,7 @@ This mode is a convenient "one-click" solution that renders your entire project 
 > [!WARNING]
 > **Overwrite Behavior Notice:** 
 > <br>
-> When using Render Full Animation with the Overwrite option enabled in Blender's Output Properties, the tool's behavior is different from a standard Blender render. Before the second pass begins, the addon will first delete all existing rendered files within the scene's frame range (excluding the jump cut frames it just rendered). This is done as a single pre-emptive cleanup step, not on a frame-by-frame basis.
+> When using `Render Full Animation` with the `Overwrite` option enabled in Blender's Output Properties, the tool's behavior is different from a standard Blender render. Before the second pass begins, the addon will first delete all existing rendered files within the scene's frame range (excluding the jump cut frames it just rendered). This is done as a single pre-emptive cleanup step, not on a frame-by-frame basis.
 
 ---
 
@@ -102,8 +102,8 @@ This workflow ensures your jump cuts and the rest of your animation render perfe
 | ----- | :---- |
 | Run **Auto CutSmart** as usual. | First, run the main addon from the Camera Properties panel to detect jumps and create the camera markers. |
 | Go to the **Render Tool Panel**. | Navigate to the Render Properties tab to find the **Auto CutSmart \- Render Tool**. |
-| **Generate the Frame List**. | Click the **Generate List from Camera Markers** button. This automatically finds every jump cut marker and adds the correct jump cut frames to the list. |
-| **Render the Full Animation**. | Click the **Render Full Animation** button. |
+| **Generate the Frame List**. | Click the `Generate List from Camera Markers` button. This automatically finds every jump cut marker and adds the correct jump cut frames to the list. |
+| **Render the Full Animation**. | Click the `Render Full Animation` button. |
 
 ---
 
