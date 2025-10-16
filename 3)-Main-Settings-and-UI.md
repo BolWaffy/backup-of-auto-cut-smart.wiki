@@ -138,4 +138,4 @@ Click this button to add a new simplification block. You can chain multiple step
 
 Previous Page: ← [2) Quick Start Guide](./2\)-Quick-Start-Guide)
 
-Next Page: → [4) Add-on Preferences](./4\)-Add-on-Preferences)
+Next Page: → [4) Custom Render Panel](./4\)-Custom-Render-Panel)
