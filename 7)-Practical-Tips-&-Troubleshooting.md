@@ -128,4 +128,4 @@ Example Log Output:
 
 ---
 
-### Next page: → [Advanced: How The Split Works](http://./7\)-Advanced-How-The-Split-Works)
+### Next page: → [Advanced: How The Split Works](./8\)-Advanced-How-The-Split-Works)
