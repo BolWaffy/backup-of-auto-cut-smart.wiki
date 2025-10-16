@@ -90,7 +90,7 @@ Deletes all locally stored learning data. This may be necessary if the profiler'
 <img alt="Preferences-Misc BUFFER" src="https://github.com/user-attachments/assets/0f16e515-a81c-414e-902f-eb0e225e192b" align="right" width="50%">
 
 
-The addon processes animation data in small chunks (buffers) across several **modal timer ticks** to prevent Blender from freezing and to allow the operation to be cancelled. These settings control the size of those chunks. (See [The 10-Stage Internal System (Progress Bar)](./6\)-Advanced-How-The-Split-Works#3-the-10-stage-internal-system-progress-bar) for further information about _buffering_.)
+The addon processes animation data in small chunks (buffers) across several **modal timer ticks** to prevent Blender from freezing and to allow the operation to be cancelled. These settings control the size of those chunks. (See [The 10-Stage Internal System (Progress Bar)](./7\)-Advanced-How-The-Split-Works#3-the-10-stage-internal-system-progress-bar) for further information about _buffering_.)
 
 ### Stage # Buffer:
 
@@ -117,7 +117,7 @@ The DEBUG tab contains settings for verbose logging, error management, and featu
 Enables logging for the jump detection process. Allows you to see the per-frame difference values. This makes it easier to find the best thresholds quickly and avoid trial and error.
 
 ### FATAL Error Reporting:
-If enabled, when the addon encounters an unexpected and FATAL error, a window will pop-up asking you if you want to submit an report to the addons GitHub issue tracker. (See [Sending Diagnostic Reports](./7\)-Appendix-Developer-&-Debug#sending-diagnostic-reports) for more information on _Error Reporting_.)
+If enabled, when the addon encounters an unexpected and FATAL error, a window will pop-up asking you if you want to submit an report to the addons GitHub issue tracker. (See [Sending Diagnostic Reports](./8\)-Appendix-Developer-&-Debug#sending-diagnostic-reports) for more information on _Error Reporting_.)
 
 <br clear="right">
 
@@ -140,4 +140,4 @@ Reprints the logs stored from the start of the last ran _camera split_ operation
 
 ---
 
-### Next page: → [5) Practical Tips & Troubleshooting](./5\)-Practical-Tips-&-Troubleshooting)
+### Next page: → [6) Practical Tips & Troubleshooting](./6\)-Practical-Tips-&-Troubleshooting)
