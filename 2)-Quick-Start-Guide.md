@@ -53,7 +53,7 @@ Your thresholds are likely **too low**, making the addon too sensitive.
 * **Increase** the values for **Location** or **Rotation** slightly to filter out subtle camera motion.
 
 > [!TIP]
-> **Avoid Trial and Error:** Enable **Jump Detection Debug Output** to quickly find the best thresholds. See [Find Thresholds Fast](./5\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast) for details.
+> **Avoid Trial and Error:** Enable **Jump Detection Debug Output** to quickly find the best thresholds. See [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast) for details.
 
 
 
