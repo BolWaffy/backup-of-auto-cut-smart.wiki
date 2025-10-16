@@ -93,4 +93,4 @@ Each stage processes data in smaller chunks (buffers) across **modal timer ticks
 
 ---
 
-### Next page: → [Appendix: Developer & Debug](http://./7\)-Appendix-Developer-&-Debug)
+### Next page: → [Appendix: Developer & Debug](./8\)-Appendix-Developer-&-Debug)
