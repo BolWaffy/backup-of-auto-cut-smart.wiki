@@ -1,5 +1,7 @@
 <img alt="Banner Pannel" src="https://github.com/user-attachments/assets/9f9cede7-7038-46aa-8203-9b4bffa393e1" />
 
+<img alt="Blender Icon Text" src="https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white" height=27px>
+
 ---
 
 # 📷 **Auto CutSmart – Seamless Jump Cuts Addon**
@@ -39,9 +41,27 @@ The addon's core job is to automate three complex steps:
 
 ---
 
-## Donate & Support
+## 💖 Support the Project
 
-This addon is developed by **BolWaffy** and maintained on GitHub. Your feedback and support are highly appreciated!
+This addon is developed by **BolWaffy**. Your feedback and support are what keep development going!
 
-* **Feedback & Bug Reports:** Use the official [GitHub Issue Tracker](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter/issues/new/choose).
-* **Support Development:** Support continued development via [Ko-fi](https://www.google.com/search?q=https://ko-fi/) or [Gumroad](https://www.google.com/search?q=https://gumroad/).
+### 💡 **Feedback & Issues**
+* **Report a Bug / Suggest a Feature:** Use the official [GitHub Issue Tracker](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter/issues/new/choose).
+
+### ☕ **Direct Support**
+If Auto CutSmart saves you time, consider supporting continued development with a small contribution.
+
+**Contribute on Buy Me a Coffee**  
+<a href="https://buymeacoffee.com/bolwaffy" target="_blank">
+  <img alt="Buy Me A Coffee" src="https://cdn.buymeacoffee.com/buttons/v2/arial-yellow.png" align="top" height="41px">
+</a>
+
+**Leave a tip on Gumroad**  
+<a href="https://bolwaffy.gumroad.com/l/AutoCutSmart-SeamlessJumpCuts" target="_blank">
+  <img alt="Leave a tip on Gumroad" src="https://github.com/user-attachments/assets/8ef75ecb-813a-45d2-9f40-52856988318f" align="top" height="41px">
+</a>
+
+
+
+
+
