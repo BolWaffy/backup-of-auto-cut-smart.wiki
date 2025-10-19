@@ -1,17 +1,17 @@
-# 🎛️ Main Settings and User Interface
 
----
-<img alt="MAIN UI-BLANK" src="https://github.com/user-attachments/assets/28847002-1a9d-485b-937b-8345efcfe838" align="right" width=50%>
+<img alt="MAIN UI-BLANK" src="https://github.com/user-attachments/assets/28847002-1a9d-485b-937b-8345efcfe838" align="right" height=500px>
 
-The **Auto CutSmart** settings are found under the **Camera Data** properties tab (the green camera icon) when a camera is selected.
+**Menu:** &nbsp; `Properties ▶ Camera Data (Green Icon) ▶ Auto CutSmart`.  
 
-This page covers the controls for running the operation and adjusting the core **Jump Detection Thresholds**.
+The **Auto CutSmart** settings are found under the **Camera Data** properties tab (the green camera icon) when a camera is selected.  
+
+This page covers the controls and settings for running the operation and adjusting the core **Jump Detection Thresholds**.
 
 <br clear="right">
 
-## 1. Core Operation Panel
+# Core Operation Panel
 
-This panel contains the primary controls to run, monitor, and reset the jump cut process.
+This panel contains the primary controls to run and monitor the jump cut process.
 
 <img alt="MAIN UI- Camera Split Button" src="https://github.com/user-attachments/assets/fc0e24f7-371f-4c09-ad02-da8a5404cb54" align="right" width="50%">
 
@@ -30,112 +30,143 @@ During the operation, a dynamic progress bar shows the current step and estimate
 > [!TIP]
 > 🛑 **To cancel the operation, press the `Esc` key.** The addon will attempt to restore the scene's prior state before the run began.
 
-
 <br clear="right">
-<br>
 
 <img alt="MAIN UI-COMPLETE" src="https://github.com/user-attachments/assets/28c79201-9693-4c23-a91c-04625a4d2807" align="right" width="50%">
 
 ### **Results**
-Once the process is finished, this section shows the **Total Jump Frames Detected**. A **Clear Results & Re-Run** button is provided to quickly reset the scene (deleting temporary cameras and markers) so you can adjust your settings and try again.
+Once the process is finished, it will show the **Total Jump Frames Detected**. There will be a button to `Clear Results` & the `Split Animation of: [Camera Name]` button to **Re-Run**.
 
 <br clear="right">
-<br>
 
 ---
 
-## 2. Jump Cut Detection Thresholds
+# Jump Cut Detection Sensitivity
 
 <img alt="MAIN UI-THRESHOLDS main" src="https://github.com/user-attachments/assets/2b686018-27c3-400e-8d17-a354f459656d" align="right" width="50%">
 
-This is the most critical section. These values define the **minimum change** required between two adjacent frames (Frame N and Frame N+1) for the movement to be registered as a jump cut.
+This is the most critical section. These values define the **minimum change** required between two adjacent frames for the movement to be registered as a jump cut.
 
-**Location**
-The minimum distance (in Blender units) the camera must move. (Default: $2.0$)
+### Location
+<ul>
+The minimum distance the camera must move. (Default: $2.0$)
+</ul>
 
-**Rotation**
-The minimum angle difference (in degrees) in Euler rotation. The addon compares all three axes (X, Y, and Z) and uses the highest difference value. (Default: $10.0^\circ$)
+### Rotation
+<ul>
+The minimum angle difference the camera must rotate. (Default: $10.0^\circ$)
+</ul>
 
-**Lens**
-The minimum focal length change (in millimeters) for perspective cameras. (Default: $10.0$)
+### Lens
+<ul>
+The minimum focal length change for perspective cameras. (Default: $10.0$)
+</ul>
 
-**Ortho Scale**
-The minimum scale change for orthographic cameras. (Default: $1.0$)
+### Ortho Scale
+<ul>
+The minimum focal scale change for orthographic cameras. (Default: $1.0$)
+</ul>
 
-### ⚠️ Common Issues with Thresholds
+## ⚠️ Common Issues with Thresholds
 
-**False Positives (Too Many Jumps Detected)**
-This means the addon is too sensitive and is splitting at minor movements.
-* Your thresholds are likely **too low**. Increase the values for **Location** or **Rotation** slightly.
+**If the addon misses a jump cut:**  
+<ul>
+Your thresholds are likely <strong>too high</strong>.
+<br>
+<strong>Decrease</strong> the relevant threshold slightly.
+</ul>
 
-**False Negatives (Missed Jumps)**
-This means the addon is ignoring real cuts.
-* Your thresholds are likely **too high**. Decrease the relevant value for the property that changed. If the camera rotated but didn't move, only decrease **Rotation**.
+**If the addon splits at undesirable movement (false positive):**
+<ul>
+Your thresholds are likely <strong>too low</strong>, making the addon too sensitive.
+<br>
+<strong>Increase</strong> the relevant threshold slightly.
+</ul>
 
 > [!TIP]
-> Enable **Jump Detection Debug Output** to see the per-frame difference values. This makes it easier to find the best thresholds quickly and avoid trial and error. For more details, check [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast).
+> Enable `Jump Detection Debug Output` to see the per-frame difference values. This makes it easier to find the best thresholds quickly and avoid trial and error. See [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast) for details.
 <br clear="right">
-<br>
 
----
-
-## 3. Advanced Camera Thresholds
+## - Advanced Camera Thresholds
 
 <img alt="MAIN UI-THRESHOLDS more camera thresholds" src="https://github.com/user-attachments/assets/07aa5163-6a58-41eb-8ce4-03b114a0fc56" align="right" width="50%">
 
 This sub-panel contains threshold values for less common, highly specialized camera properties. These are typically left at their conservative defaults unless you are animating complex sensor shifts or lens distortions.
 
-* **Shift X / Shift Y:** Thresholds for film back shifting (sensor offset).
-* **Sensor Width / Height:** Change in camera sensor dimensions that should count as a jump.
-* **Fisheye / Panorama Fields:** For *Panoramic* or *Fisheye* perspective camera types, this includes thresholds for FOV, Lens, and Polynomial Coefficients.
+### Shift X / Shift Y:
+<ul>
+Thresholds for film back shifting (sensor offset).
+</ul>
+
+### Sensor Width / Height:
+<ul>
+Change in camera sensor dimensions that should count as a jump.
+</ul>
+
+### Fisheye / Panorama Fields:
+<ul>
+For <em>Panoramic</em> or <em>Fisheye</em> perspective camera types, this includes thresholds for FOV, Lens, and Polynomial Coefficients.
+</ul>
 
 <br clear="right">
-<br>
 
 ---
 
-## 3. Duplicated Camera Naming
+# Duplicated Camera Naming
 
 <img alt="MAIN UI-NAMING" src="https://github.com/user-attachments/assets/6696ba7d-fb37-41ad-860d-11fe6626053a" align="right" width="50%">
 
 These fields control the naming convention for the two new cameras created by the addon (Camera A and Camera B). This helps prevent name collisions and keeps your Outliner organized.
 
-**Custom Camera Name Prefix**
-Sets a base name for the new cameras (e.g., `Shot_`). If left blank, the original camera's name will be used as the prefix.
+### Custom Camera Name Prefix
+<ul>
+Sets a base name for the new cameras (e.g., <code>Shot.</code>). 
+<br>
+If left blank, the original camera's name will be used as the prefix.
+</ul>
 
-**Suffix Type**
-Choose the style used to differentiate the two duplicate cameras: **Number** (`.1`, `.2`) or **Letter** (`.A`, `.B`).
+### Suffix Type
+<ul>
+Choose the style used to differentiate the two duplicate cameras:
+<br>
+&nbsp; &nbsp; &nbsp; &nbsp; <strong>- Number: </strong> <code>.1</code> <code>.2</code>
+<br>
+&nbsp; &nbsp; &nbsp; &nbsp; <strong>- Letter: </strong> <code>.A</code> <code>.B</code>
+</ul>
 
 <br clear="right">
-<br>
 
-## 4. Interactive F-Curve Decimation
+# Interactive F-Curve Decimation
 
 <img alt="MAIN UI-DECIMATION (blank)" src="https://github.com/user-attachments/assets/e1ce09fe-68be-4d5c-bfc4-3fbeb27260cc" align="right" width="50%">
 
-This tool simplifies the baked keyframes on the newly created cameras **after** the split operation is complete.
+This tool simplifies the baked keyframes on the newly created cameras **after** the split operation is complete.  
+The decimation process removes redundant keyframes, simplifying the F-curves, reducing file size, and making the animation easier to manually edit in the Graph Editor.
 
 > [!IMPORTANT]
-> ⚠️ **This panel is only functional if Keep Bake Frames is ENABLED.**
-
-The decimation process removes redundant keyframes, simplifying the F-curves, reducing file size, and making the animation easier to manually edit in the Graph Editor.
+> ⚠️ This panel is only available when `Keep Bake Frames` is ENABLED in the addon preferences. See [Keep Bake Frames](./5\)-Add-on-Preferences#keep-bake-frames) for details.
 
 <br clear="right">
 
 <img alt="MAIN UI-DECIMATION (filled)" src="https://github.com/user-attachments/assets/7e85fb48-a8f5-423b-84e6-028478516a97" align="right" width="50%">
 
-**Add Decimate Step**
-Click this button to add a new simplification block. You can chain multiple steps to run sequentially.
+### Add Decimate Step
+Click this button to add a new simplification block. You can chain multiple steps to run sequentially:
 
-* **By Ratio:** Removes a percentage of keyframes from the curve. A factor of $0.5$ removes approximately $50\%$ of the keyframes.
-* **By Error Margin:** A more precise method. It removes keyframes only if the resulting simplified curve does not deviate from the original motion by more than the specified error value.
+<ul>
+<strong>- By Ratio: </strong> 
+<ul>Removes a percentage of keyframes from the curve. A factor of $0.5$ removes approximately 50% of the keyframes. </ul>
+
+<br>
+
+<strong>- By Error Margin: </strong> 
+<ul> Removes keyframes only if the resulting simplified curve does not deviate from the original motion by more than the specified error value.</ul>
+</ul>
 
 <br clear="right">
 
 ---
 
-### Navigation
+Previous Page: ← [Quick Start Guide](./2\)-Quick-Start-Guide)
 
-Previous Page: ← [2) Quick Start Guide](./2\)-Quick-Start-Guide)
-
-Next Page: → [4) Custom Render Panel](./4\)-Custom-Render-Panel)
+Next Page: → [Custom Render Panel](./4\)-Custom-Render-Panel)
