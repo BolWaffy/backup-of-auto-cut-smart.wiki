@@ -154,4 +154,6 @@ See <a href="./8\)-Appendix-Developer-&-Debug#sending-diagnostic-reports">Sendin
 
 ---
 
-### Next page: → [6) Practical Tips & Troubleshooting](./6\)-Practical-Tips-&-Troubleshooting)
+Previous Page: ← [Custom Render Panel](./4\)-Custom-Render-Panel)
+
+Next Page: → [Practical Tips & Troubleshooting](./6\)-Practical-Tips-&-Troubleshooting)
