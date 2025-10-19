@@ -1,49 +1,43 @@
----
+# Prerequisites
 
-This page guides you through downloading the addon and installing it in Blender.
+Before installing, make sure you have the correct addon file and Blender version.
 
-## 1. Prerequisites
+### **File:**  
+- You need the `AutoCutSmart.zip` file. Do **not** unzip this file; Blender installs it directly from the compressed ZIP.
 
-Before installing, ensure you have the correct file and Blender version.
-
-**File:**
-You need the **`AutoCutSmart.zip`** file. Do **not** unzip this file; Blender installs it directly from the compressed ZIP.
-
+<!--
 > [!TIP]
 > Always download the latest stable release from the official [GitHub Releases page](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter/releases). Do not download the entire repository as a ZIP, as that won't work.
+-->
 
-**Blender Version:**
-The addon is compatible with **Blender 3.0 - 4.2**. # _Older versions of blender may not work_. **Currently** working on addon to work with Blender 4.3+.
+### **Blender Version:**  
+- The addon is compatible with **`Blender 3.0 - 4.2`**.  
+**Currently** working on making the addon compatible with Blender 4.3+.
+
+<br>
+
+# Installation Steps
+
+Follow these steps to install the addon:
+
+&nbsp;**Step 1.**  
+&nbsp;&nbsp;&nbsp; In Blender, go to **`Edit ‣ Preferences ‣ Add-ons.`**
+
+&nbsp;**Step 2.**  
+&nbsp;&nbsp;&nbsp; Click the Arrow in the top right corner and click `Install From Disk`
+
+&nbsp;**Step 3.**  
+&nbsp;&nbsp;&nbsp; Navigate to where you saved the `AutoCutSmart.zip` file and select it. Then click `Install from Disk`.
+
+&nbsp;**Step 4.**  
+&nbsp;&nbsp;&nbsp; After installation, the addon will appear in the search bar. Check the box to enable it.
+
+&nbsp;&nbsp;&nbsp; Click **'Save Preferences'** button or ensure **'Auto Save Preferences'** is enabled.
+
+After enabling, the UI will appear in the **Camera Properties** tab (the green camera icon) whenever a camera object is selected. And the custom render panel will appear in the **Render** Tab.
 
 ---
 
-## 2. Installation Steps
+Previous Page: ← [Home](./HOME)
 
-Follow these three steps to install the addon:
-
-**Step 1. Open Preferences**
-In Blender, go to **Edit** ▶ **Preferences**.
-
-**Step 2. Install the ZIP File**
-In the Preferences window, select the **Add-ons** tab, then click the **Install** button.
-
-* A file browser will open. Navigate to where you saved the **`AutoCutSmart.zip`** file and select it.
-* Click **Install Add-on** at the bottom right.
-
-**Step 3. Enable the Addon**
-After installation, the addon will appear in the search bar. Check the box to activate it.
-
-* Type `Auto CutSmart` into the search field.
-* Check the box next to **'Auto CutSmart – Seamless JumpCuts'** to enable the addon.
-* Click the **'Save Preferences'** button or ensure **'Auto Save Preferences'** is enabled.
-
-> [!NOTE]
-> After enabling, the addon's settings will appear in the **Camera Properties** tab (the green camera icon) whenever a camera object is selected.
-
----
-
-### Navigation
-
-Previous Page: ← [HOME](./HOME)
-
-Next Page: → [2) Quick Start Guide](./2\)-Quick-Start-Guide)
+Next Page: → [Quick Start Guide](./2\)-Quick-Start-Guide)
