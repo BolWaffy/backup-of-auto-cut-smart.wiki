@@ -1,12 +1,8 @@
-# 🛠️ Practical Tips & Troubleshooting
-
----
-
 If you’re not getting the results you expect, this page covers practical advice and recommended fixes for common issues encountered while using the **Auto CutSmart Addon**.
 
-## 1. Common Problems and Solutions
+# 1. Common Problems and Solutions
 
-### 1) Too Many or Too Few Jumps Detected
+## 1) Too Many or Too Few Jumps Detected
 
 **Symptom:** The addon is either splitting at minor movements (too sensitive) or missing real cuts (not sensitive enough).
 
@@ -18,7 +14,7 @@ If you’re not getting the results you expect, this page covers practical advic
 > [!TIP]
 > **Use the Debug Output:** To skip trial and error, enable **Jump Detection Debug Output** in the [Add-on Preferences](./5\)-Add-on-Preferences#enable-jump-detection-debug-output) to see the exact difference values per frame. Also see [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast).
 
-### 2) Blender Freezes or Crashes During Operation
+## 2) Blender Freezes or Crashes During Operation
 
 **Symptom:** Blender becomes unresponsive or crashes during the split process.
 
@@ -28,7 +24,7 @@ If you’re not getting the results you expect, this page covers practical advic
 2.  **Optimize Data Handling:** Ensure **Keep Bake Frames** is **DISABLED** in the [Add-on Preferences](./5\)-Add-on-Preferences#keep-bake-frames) if you don't plan to use decimation tools.
 3.  **Graph Editor Context:** If crashes happen during decimation, try manually opening a **Graph Editor** window *before* running the addon.
 
-### 3) Motion Blur Keyframes Not Appearing or Working
+## 3) Motion Blur Keyframes Not Appearing or Working
 
 **Symptom:** You enabled the Motion Blur setting, but the transition is still messy, or no keyframes appear.
 
@@ -38,7 +34,7 @@ If you’re not getting the results you expect, this page covers practical advic
 2.  **Blender Version Limitation:** If you are using **Blender version 4.1 or less**, this feature is **not supported in the Eevee** render engine. You must upgrade to Blender 4.2+ or switch to Cycles.
 3.  **Action Name:** If the scene had no animation action before, the addon creates one named `SceneMotionBlurAction`.
 
-### 4) Marker or Camera Name Conflicts
+## 4) Marker or Camera Name Conflicts
 
 **Symptom:** The addon removes existing cameras or the new camera names conflict with other objects in your scene.
 
@@ -50,7 +46,7 @@ If you’re not getting the results you expect, this page covers practical advic
 > [!NOTE]
 > Ensure markers are visible by checking **Timeline** ▶ **View** ▶ **Markers** in the Timeline editor.
 
-### 5) Graph Editor Errors During Decimation
+## 5) Graph Editor Errors During Decimation
 
 **Symptom:** Decimation fails with operator context errors, even if **Keep Bake Frames** is enabled.
 
@@ -62,7 +58,7 @@ If you’re not getting the results you expect, this page covers practical advic
 > [!TIP]
 > You can run the decimation process again later manually once your scene is stable.
 
-### 6) Inaccurate Progress Bar
+## 6) Inaccurate Progress Bar
 
 **Symptom:** The progress bar jumps erratically or feels unresponsive, and estimates are wrong.
 
@@ -73,7 +69,7 @@ If you’re not getting the results you expect, this page covers practical advic
 
 ---
 
-## 2. Practical Tips for Best Results
+# 2. Practical Tips for Best Results
 
 * **Start with conservative thresholds** — the defaults work well in most typical jump cuts.
 * **Always select a properly animated camera** — the addon requires the object to have animation data.
@@ -82,11 +78,11 @@ If you’re not getting the results you expect, this page covers practical advic
 
 ---
 
-## 3. Find Thresholds Fast
+# 3. Find Thresholds Fast
 
 The addon provides a fast and convenient way of find the best thresholds to use.
 
-### Enable Verbose Logging:
+## Enable Verbose Logging:
 
 To see detailed logs for troubleshooting:
 
@@ -98,13 +94,13 @@ To see detailed logs for troubleshooting:
 > [!TIP]
 > **Info Panel** is recommended. The logs will appear in Blender’s **Info Editor** (found under the *Scripting* editor category).
 
-### Reprint Stored Logs:
+## Reprint Stored Logs:
 
 Logs from the **last run only** are stored internally.
 
 * To view them again, go to the **Debug Tab** and click the `Reprint Stored Logs` button.
 
-### Interpreting Debug Output:
+## Interpreting Debug Output:
 
 The reprinted logs will show all the evaluated keyframes. The leading symbols will tell you if the evaluated keyframe was considered a Jump frame or not:
 
@@ -113,7 +109,7 @@ The reprinted logs will show all the evaluated keyframes. The leading symbols wi
 | `■ == [Frame: #] == ■` | Keyframe is considered a **Jumpframe**. |
 | `○ xx [Frame: #] xx ○` | Keyframe is considered **NOT** a Jump Frame. |
 
-### Adjust Thresholds:
+## Adjust Thresholds:
 
 Tune the detection thresholds based on the difference values reported in the logs.
 
