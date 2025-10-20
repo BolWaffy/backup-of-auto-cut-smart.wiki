@@ -14,7 +14,7 @@ This panel contains the primary controls to run and monitor the jump cut process
 <img alt="MAIN UI- Camera Split Button" src="https://github.com/user-attachments/assets/fc0e24f7-371f-4c09-ad02-da8a5404cb54" align="right" width="50%">
 
 ### **Split Animation of: [Camera Name]**
-This is the main button to start the process. The addon will analyze the animation, create two new cameras, and add markers to the timeline.
+This is the main button to start the process. When clicked, the addon will analyze the animation, create two new cameras, and add markers to your timeline.
 
 > [!NOTE]
 > This button is disabled if the selected object isn't an animated camera.
@@ -34,7 +34,7 @@ Shows the progress of the operation.
 <img alt="MAIN UI-COMPLETE" src="https://github.com/user-attachments/assets/28c79201-9693-4c23-a91c-04625a4d2807" align="right" width="50%">
 
 ### **Results**
-After the process is complete, this area shows how many jump cuts were found.
+After the process is complete, this area shows how many jump cuts were detected.
 
 <br clear="right">
 
@@ -44,7 +44,7 @@ After the process is complete, this area shows how many jump cuts were found.
 
 <img alt="MAIN UI-THRESHOLDS main" src="https://github.com/user-attachments/assets/2b686018-27c3-400e-8d17-a354f459656d" align="right" width="50%">
 
-This is the most important section. These values determine how much the camera needs to move or change for the addon to register a "jump cut."
+This section contains the most important settings for jump cut detection. These values determine how much the camera must move or change before the addon registers a "jump cut."
 
 ### Location
 <ul>
@@ -83,14 +83,14 @@ Your thresholds are likely <strong>too low</strong>, making the addon too sensit
 </ul>
 
 > [!TIP]
-> Enable `Jump Detection Debug Output` to see the per-frame difference values. This makes it easier to find the best thresholds quickly and avoid trial and error. See [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast) for details.
+> Enable `Jump Detection Debug Output` to see the per-frame difference values. This will help you find the optimal thresholds more quickly, without trial and error. See [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast) for details.
 <br clear="right">
 
-## - Advanced Camera Thresholds
+## Advanced Camera Thresholds
 
 <img alt="MAIN UI-THRESHOLDS more camera thresholds" src="https://github.com/user-attachments/assets/07aa5163-6a58-41eb-8ce4-03b114a0fc56" align="right" width="50%">
 
-This sub-panel contains threshold values for less common, highly specialized camera properties. You can ignore these Thresholds unless you are animating complex sensor shifts or lens distortions.
+This sub-panel contains threshold values for less common, highly specialized camera properties. You can generally ignore these unless you're working with complex sensor shifts or lens distortions.
 
 ### Shift X / Shift Y:
 <ul>
@@ -99,12 +99,12 @@ Thresholds for film back shifting (sensor offset).
 
 ### Sensor Width / Height:
 <ul>
-Change in camera sensor dimensions that should count as a jump.
+Thresholds for changes in camera sensor dimensions.
 </ul>
 
 ### Fisheye / Panorama Fields:
 <ul>
-For <em>Panoramic</em> or <em>Fisheye</em> perspective camera types, this includes thresholds for FOV, Lens, and Polynomial Coefficients.
+Thresholds for <strong>Panoramic</strong> or <strong>Fisheye</strong> perspective camera types, including FOV, Lens, and Polynomial Coefficients.
 </ul>
 
 <br clear="right">
@@ -139,7 +139,7 @@ Choose the style used to differentiate the two duplicate cameras:
 
 <img alt="MAIN UI-DECIMATION (blank)" src="https://github.com/user-attachments/assets/e1ce09fe-68be-4d5c-bfc4-3fbeb27260cc" align="right" width="50%">
 
-This tool simplifies the animation curves on the new cameras, which can make your project file smaller and easier to edit.
+This tool simplifies the animation curves for the new cameras, making your project file smaller and easier to edit.
 
 > [!IMPORTANT]
 > ⚠️ This panel is only available if `Keep Bake Frames` is enabled in the addon preferences. See [Keep Bake Frames](./5\)-Add-on-Preferences#keep-bake-frames) for details.
@@ -153,12 +153,12 @@ Adds a new simplification step. You can simplify by:
 
 <ul>
 <strong>- By Ratio: </strong> 
-<ul>Removes a percentage of keyframes from the curve. A factor of $0.5$ removes approximately 50% of the keyframes. </ul>
+<ul>Removes a percentage of keyframes. For example, a factor of 0.5 removes 50% of keyframes. </ul>
 
 <br>
 
 <strong>- By Error Margin: </strong> 
-<ul> Removes keyframes only if the resulting simplified curve does not deviate from the original motion by more than the specified error value.</ul>
+<ul>Removes keyframes if the resulting simplified curve deviates from the original motion by more than the specified error margin.</ul>
 </ul>
 
 <br clear="right">
