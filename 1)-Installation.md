@@ -1,40 +1,28 @@
 # Prerequisites
 
-Before installing, make sure you have the correct addon file and Blender version.
+### **• File:**  
+<ul> You need the <code>AutoCutSmart.zip</code> file. <strong>Do not unzip it.</strong> Blender installs directly from the <code>.zip</code> file. </ul>
 
-### **File:**  
-- You need the `AutoCutSmart.zip` file. Do **not** unzip this file; Blender installs it directly from the compressed ZIP.
-
-<!--
-> [!TIP]
-> Always download the latest stable release from the official [GitHub Releases page](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter/releases). Do not download the entire repository as a ZIP, as that won't work.
--->
-
-### **Blender Version:**  
-- The addon is compatible with **`Blender 3.0 - 4.2`**.  
-**Currently** working on making the addon compatible with Blender 4.3+.
+### **• Blender Version:**  
+<ul> The addon is compatible with <strong><code>Blender 3.0 - 4.2</code></strong>.
+<br>
+Currently working on making the addon compatible with Blender 4.3+</ul>
 
 <br>
 
 # Installation Steps
 
-Follow these steps to install the addon:
+**1.** &nbsp; In Blender, go to **`Edit ‣ Preferences ‣ Add-ons.`**
 
-&nbsp;**Step 1.**  
-&nbsp;&nbsp;&nbsp; In Blender, go to **`Edit ‣ Preferences ‣ Add-ons.`**
+**2.** &nbsp; Click `Install From Disk` and navigate to where you saved `AutoCutSmart.zip`.
 
-&nbsp;**Step 2.**  
-&nbsp;&nbsp;&nbsp; Click the Arrow in the top right corner and click `Install From Disk`
+**3.** &nbsp; Select the file and click `Install from Disk`..
 
-&nbsp;**Step 3.**  
-&nbsp;&nbsp;&nbsp; Navigate to where you saved the `AutoCutSmart.zip` file and select it. Then click `Install from Disk`.
+**4.** &nbsp; The addon will now appear in your list. **Check the box** to enable it.
 
-&nbsp;**Step 4.**  
-&nbsp;&nbsp;&nbsp; After installation, the addon will appear in the search bar. Check the box to enable it.
+**5.** &nbsp; Click **'Save Preferences'** if they don't save automatically.
 
-&nbsp;&nbsp;&nbsp; Click **'Save Preferences'** button or ensure **'Auto Save Preferences'** is enabled.
-
-After enabling, the UI will appear in the **Camera Properties** tab (the green camera icon) whenever a camera object is selected. And the custom render panel will appear in the **Render** Tab.
+Once enabled, you will find the addon's settings in the **Camera Properties** (the green camera icon) whenever a camera is selected. You will also find the addon’s custom render panel in the **Render** Tab.
 
 ---
 
