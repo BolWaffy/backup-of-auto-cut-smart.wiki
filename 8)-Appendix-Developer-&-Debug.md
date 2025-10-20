@@ -41,7 +41,24 @@ If you encounter critical errors:
 
 # Final Resources
 
-* **Project Repository**: For the latest updates, please visit the official [GitHub Repository](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter).
-* **Feedback**: Please use the official [GitHub Issue Tracker](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter/issues/new/choose) for bug reports and suggestions.
-
 ---
+
+## 💖 Support the Project
+
+This addon is developed by **BolWaffy**. Your feedback and support are what keep development going!
+
+### 💡 **Feedback & Issues**
+* **Report a Bug / Suggest a Feature:** Use the official [GitHub Issue Tracker](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter/issues/new/choose).
+
+### ☕ **Direct Support**
+If Auto CutSmart saves you time, consider supporting continued development with a small contribution.
+
+**Contribute on Buy Me a Coffee**  
+<a href="https://buymeacoffee.com/bolwaffy" target="_blank">
+  <img alt="Buy Me A Coffee" src="https://cdn.buymeacoffee.com/buttons/v2/arial-yellow.png" align="top" height="41px">
+</a>
+
+**Leave a tip on Gumroad**  
+<a href="https://bolwaffy.gumroad.com/l/AutoCutSmart-SeamlessJumpCuts" target="_blank">
+  <img alt="Leave a tip on Gumroad" src="https://github.com/user-attachments/assets/8ef75ecb-813a-45d2-9f40-52856988318f" align="top" height="41px">
+</a>
