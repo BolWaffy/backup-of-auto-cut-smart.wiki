@@ -123,5 +123,7 @@ Example Log Output:
 
 
 ---
+Previous Page: ← [Add-on Preferences](./5\)-Add-on-Preferences)
 
-### Next page: → [Advanced: How The Split Works](./7\)-Advanced-How-The-Split-Works)
+Next Page: → [How The Split Works](./7\)-How-The-Split-Works)
+
