@@ -1,6 +1,6 @@
 If you’re not getting the results you expect, this page covers practical advice and recommended fixes for common issues encountered while using the **Auto CutSmart Addon**.
 
-# 1. Common Problems and Solutions
+# Common Problems and Solutions
 
 ## 1) Too Many or Too Few Jumps Detected
 
@@ -69,7 +69,7 @@ If you’re not getting the results you expect, this page covers practical advic
 
 ---
 
-# 2. Practical Tips for Best Results
+# Practical Tips for Best Results
 
 * **Start with conservative thresholds** — the defaults work well in most typical jump cuts.
 * **Always select a properly animated camera** — the addon requires the object to have animation data.
@@ -78,7 +78,7 @@ If you’re not getting the results you expect, this page covers practical advic
 
 ---
 
-# 3. Find Thresholds Fast
+# Find Thresholds Fast
 
 The addon provides a fast and convenient way of find the best thresholds to use.
 
