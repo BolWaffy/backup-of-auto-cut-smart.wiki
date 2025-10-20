@@ -2,7 +2,7 @@
 
 **Location:** &nbsp; `Properties ‣ Render Properties ‣ Auto CutSmart - Render Tool`.  
 
-This tool is primarily designed for **Cycles** users who have enabled the `Set Scene Motionblur Keyframes` feature. However, for **Eevee** users, the `Render Only Specific Frames` feature can still be useful. See ["When to use it"](#-when-to-use-it) under Render Only Specific Frames for more details.
+This tool is primarily designed for **Cycles** users who have enabled the `Set Scene Motionblur Keyframes` feature. However, for **Eevee** users, the `Render Only Specific Frames` feature can still be useful. See ["When to use it"](./4\)-Custom-Render-Panel#-when-to-use-it) under Render Only Specific Frames for more details.
 
 
 <br clear="right">
