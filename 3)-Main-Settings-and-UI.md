@@ -1,11 +1,9 @@
 
 <img alt="MAIN UI-BLANK" src="https://github.com/user-attachments/assets/28847002-1a9d-485b-937b-8345efcfe838" align="right" height=500px>
 
-**Menu:** &nbsp; `Properties ▶ Camera Data (Green Icon) ▶ Auto CutSmart`.  
+**Location:** &nbsp; `Properties ▶ Camera Data (Green Icon) ▶ Auto CutSmart`.  
 
-The **Auto CutSmart** settings are found under the **Camera Data** properties tab (the green camera icon) when a camera is selected.  
-
-This page covers the controls and settings for running the operation and adjusting the core **Jump Detection Thresholds**.
+This panel contains all the main camera splitting controls for the addon.
 
 <br clear="right">
 
@@ -16,26 +14,27 @@ This panel contains the primary controls to run and monitor the jump cut process
 <img alt="MAIN UI- Camera Split Button" src="https://github.com/user-attachments/assets/fc0e24f7-371f-4c09-ad02-da8a5404cb54" align="right" width="50%">
 
 ### **Split Animation of: [Camera Name]**
-This is the main button that starts the process. The addon will first analyze the camera, then create the duplicate cameras, split the animation, and insert the alternating timeline markers.
+This is the main button to start the process. The addon will analyze the animation, create two new cameras, and add markers to the timeline.
 
 > [!NOTE]
-> This button is disabled if the selected object is not a camera or has no keyframed animation.
+> This button is disabled if the selected object isn't an animated camera.
 
 <br clear="right">
 
 <img alt="MAIN UI-PROGRESS" src="https://github.com/user-attachments/assets/1803f2e0-f80e-49f6-9fd1-daba360e0d04" align="right" width="50%">
 
 ### **Progress Bar**
-During the operation, a dynamic progress bar shows the current step and estimated completion.
+Shows the progress of the operation. 
 > [!TIP]
-> 🛑 **To cancel the operation, press the `Esc` key.** The addon will attempt to restore the scene's prior state before the run began.
+> 🛑 **You can press `Esc` key to cancel.**
 
 <br clear="right">
+<br>
 
 <img alt="MAIN UI-COMPLETE" src="https://github.com/user-attachments/assets/28c79201-9693-4c23-a91c-04625a4d2807" align="right" width="50%">
 
 ### **Results**
-Once the process is finished, it will show the **Total Jump Frames Detected**. There will be a button to `Clear Results` & the `Split Animation of: [Camera Name]` button to **Re-Run**.
+After the process is complete, this area shows how many jump cuts were found.
 
 <br clear="right">
 
@@ -45,26 +44,26 @@ Once the process is finished, it will show the **Total Jump Frames Detected**. T
 
 <img alt="MAIN UI-THRESHOLDS main" src="https://github.com/user-attachments/assets/2b686018-27c3-400e-8d17-a354f459656d" align="right" width="50%">
 
-This is the most critical section. These values define the **minimum change** required between two adjacent frames for the movement to be registered as a jump cut.
+This is the most important section. These values determine how much the camera needs to move or change for the addon to register a "jump cut."
 
 ### Location
 <ul>
-The minimum distance the camera must move. (Default: $2.0$)
+The minimum distance the camera must move.
 </ul>
 
 ### Rotation
 <ul>
-The minimum angle difference the camera must rotate. (Default: $10.0^\circ$)
+The minimum angle the camera must rotate.
 </ul>
 
 ### Lens
 <ul>
-The minimum focal length change for perspective cameras. (Default: $10.0$)
+The minimum change in focal length.
 </ul>
 
 ### Ortho Scale
 <ul>
-The minimum focal scale change for orthographic cameras. (Default: $1.0$)
+The minimum change for orthographic cameras.
 </ul>
 
 ## ⚠️ Common Issues with Thresholds
@@ -91,7 +90,7 @@ Your thresholds are likely <strong>too low</strong>, making the addon too sensit
 
 <img alt="MAIN UI-THRESHOLDS more camera thresholds" src="https://github.com/user-attachments/assets/07aa5163-6a58-41eb-8ce4-03b114a0fc56" align="right" width="50%">
 
-This sub-panel contains threshold values for less common, highly specialized camera properties. These are typically left at their conservative defaults unless you are animating complex sensor shifts or lens distortions.
+This sub-panel contains threshold values for less common, highly specialized camera properties. You can ignore these Thresholds unless you are animating complex sensor shifts or lens distortions.
 
 ### Shift X / Shift Y:
 <ul>
@@ -116,7 +115,7 @@ For <em>Panoramic</em> or <em>Fisheye</em> perspective camera types, this includ
 
 <img alt="MAIN UI-NAMING" src="https://github.com/user-attachments/assets/6696ba7d-fb37-41ad-860d-11fe6626053a" align="right" width="50%">
 
-These fields control the naming convention for the two new cameras created by the addon (Camera A and Camera B). This helps prevent name collisions and keeps your Outliner organized.
+This section controls how the two new cameras are named.
 
 ### Custom Camera Name Prefix
 <ul>
@@ -140,18 +139,17 @@ Choose the style used to differentiate the two duplicate cameras:
 
 <img alt="MAIN UI-DECIMATION (blank)" src="https://github.com/user-attachments/assets/e1ce09fe-68be-4d5c-bfc4-3fbeb27260cc" align="right" width="50%">
 
-This tool simplifies the baked keyframes on the newly created cameras **after** the split operation is complete.  
-The decimation process removes redundant keyframes, simplifying the F-curves, reducing file size, and making the animation easier to manually edit in the Graph Editor.
+This tool simplifies the animation curves on the new cameras, which can make your project file smaller and easier to edit.
 
 > [!IMPORTANT]
-> ⚠️ This panel is only available when `Keep Bake Frames` is ENABLED in the addon preferences. See [Keep Bake Frames](./5\)-Add-on-Preferences#keep-bake-frames) for details.
+> ⚠️ This panel is only available if `Keep Bake Frames` is enabled in the addon preferences. See [Keep Bake Frames](./5\)-Add-on-Preferences#keep-bake-frames) for details.
 
 <br clear="right">
 
 <img alt="MAIN UI-DECIMATION (filled)" src="https://github.com/user-attachments/assets/7e85fb48-a8f5-423b-84e6-028478516a97" align="right" width="50%">
 
 ### Add Decimate Step
-Click this button to add a new simplification block. You can chain multiple steps to run sequentially:
+Adds a new simplification step. You can simplify by:
 
 <ul>
 <strong>- By Ratio: </strong> 
