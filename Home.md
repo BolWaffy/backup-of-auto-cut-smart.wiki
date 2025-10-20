@@ -8,9 +8,9 @@
 
 ## ✨ What is Auto CutSmart?
 
-**Auto CutSmart** is a **free Blender addon** that solves the problem of harsh motion blur artifacts that happen during a **jump cut** (a camera instantly moving to a new position between frames).
+**Auto CutSmart** is a **free Blender addon** that fixes the ugly motion blur you get during a "jump cut" (when a camera instantly moves to a new position).
 
-Instead of a messy streak, the addon automatically manages the cut by splitting your animation across two dedicated cameras. This simple technique ensures Blender calculates motion blur correctly, giving you a clean, seamless transition.
+Instead of a blurry mess, the addon splits your animation across two cameras. This simple trick ensures Blender calculates the motion blur correctly, giving you a clean, seamless transition between shots.
 
 | Harsh Artifact (Before) | Seamless Cut (After) |
 | :---: | :---: |
@@ -20,24 +20,21 @@ Instead of a messy streak, the addon automatically manages the cut by splitting 
 
 ## 🚀 **Getting Started**
 
-If you’re brand new to Auto CutSmart, the best place to start is the **Quick Start Guide** which gets you up and running in minutes.
+New to Auto CutSmart? Start with the **Quick Start Guide** to get up and running in minutes.
 
-Next Page: → [Installation](./1\)-Installation)
+1. [Installation](./1\)-Installation)
 
-Followed by: → [Quick Start Guide](./2\)-Quick-Start-Guide)
+2. [Quick Start Guide](./2\)-Quick-Start-Guide)
 
 You can also watch the [Full Walkthrough Tutorial on YouTube](https://youtu.be/0FEZ09vCKDM?si=F6G-guGot9T_jbJC).
 
+## 🧠 **How It Works**
 
----
+The addon automates three main steps:
 
-## 🧠 **The Simple Goal: How It Works**
-
-The addon's core job is to automate three complex steps:
-
-1.  **Detection:** It finds frames where the camera's movement (location or rotation) is greater than your set threshold.
-2.  **Splitting:** It duplicates your camera into a **Camera A** and **Camera B** and splits the animation segments between them.
-3.  **Switching:** It adds special **Timeline Markers** that automatically tell Blender to switch from Camera A to Camera B exactly at the cut frame, ensuring a perfect, motion-blur-free transition.
+1.  **Detects Jumps:** It scans your animation to find frames where the camera moves or rotates more than a certain amount.
+2.  **Splits Animation:** It duplicates your camera (into "Camera A" and "Camera B") and divides the animation between them.
+3.  **Switches Cameras:** It adds markers to your timeline that automatically switch between Camera A and Camera B at the exact moment of the cut. This creates a clean, motion-blur-free transition.
 
 ---
 
