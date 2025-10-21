@@ -5,13 +5,13 @@ Here are solutions to common problems you might encounter.
 
 **Problem:** The add-on is splitting at the wrong moments or missing cuts.
 
-**Solution:** Adjust the **Jump Cut Detection Thresholds** in the [Main Settings UI](./3\)-Main-Settings-and-UI#2-jump-cut-detection-thresholds).
+**Solution:** Adjust the `Jump Cut Detection Sensitivity` in the [Main Settings UI](./3\)-Main-Settings-and-UI#jump-cut-detection-sensitivity).
 
 * **Too many jumps?** **Increase** the `Location` and/or `Rotation` thresholds slightly.
 * **Missed jumps?** **Decrease** the thresholds slightly.
 
 > [!TIP]
-> **Pro-Tip:** Use the **Jump Detection Debug Output** in the [Add-on Preferences](./5\)-Add-on-Preferences#enable-jump-detection-debug-output) to find the exact values you need. See the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast) section below.
+> **Pro-Tip:** Use the `Jump Detection Debug Output` in the [Add-on Preferences](./5\)-Add-on-Preferences#enable-jump-detection-debug-output) to find the exact values you need. See the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) section below.
 
 ## 2. Blender Freezes or Crashes During Operation
 
@@ -19,7 +19,7 @@ Here are solutions to common problems you might encounter.
 
 **Solution:**
 
-1.  Go to the `Add-ons Preferences > MISC Options > Stage Buffering` and **lower the buffer values**. See [Stage Buffering](./5\)-Add-on-Preferences#3-stage-buffering) in Add-on Preferences.
+1.  Go to the `Add-ons Preferences > MISC Options > Stage Buffering` and **lower the buffer values**. See [Stage Buffering](./5\)-Add-on-Preferences#3-stage-buffering-performance) in Add-on Preferences.
 2.  If you don't need to edit the new cameras' animation, make sure **Keep Bake Frames** is **disabled** in the preferences. See [Keep Bake Frames](./5\)-Add-on-Preferences#keep-bake-frames).
 
 ## 3. Motion Blur Keyframes Not Working
@@ -35,7 +35,7 @@ Here are solutions to common problems you might encounter.
 
 **Problem:** The add-on removes existing cameras, or the new camera names conflict with other objects in your scene.
 
-**Solution:** Adjust the naming convention in the [Duplicated Camera Naming panel](./3\)-Main-Settings-and-UI#3-duplicated-camera-naming):
+**Solution:** Adjust the naming convention in the [Duplicated Camera Naming panel](./3\)-Main-Settings-and-UI#duplicated-camera-naming):
 
 * Use a clear **Custom Camera Name Prefix** (e.g., `Shot_Acs_`).
 * Switch between **Number** or **Letter** suffix type to prevent collisions.
@@ -61,8 +61,8 @@ Here are solutions to common problems you might encounter.
 
 **Solution:**
 
-* Enable **Keep Learning** in the [Add-on Preferences](./5\)-Add-on-Preferences#keep-learning) to improve future estimates. It requires several runs to gather enough data.
-* If the estimates suddenly become inaccurate (e.g., after a major Blender update), use **Reset Learning Data** in the Preferences.
+* Enable `Keep Learning` in the [Add-on Preferences](./5\)-Add-on-Preferences#keep-learning) to improve future estimates. It requires several runs to gather enough data.
+* If the estimates suddenly become inaccurate (e.g., after a major Blender update), use `Reset Learning Data` in the [Add-on Preferences](./5\)-Add-on-Preferences#2-stage-weights-learning).
 
 ---
 
@@ -105,7 +105,7 @@ The reprinted logs will show all the evaluated keyframes. The leading symbols wi
 <ul>It's always a good idea to save your project before running the add-on.</ul>
 
 **Animate your thresholds:**
-<ul>You can keyframe the threshold values if you need different sensitivities for different parts of your animation. Just remember to set the keyframe interpolation to <strong>Constant</strong>.</ul>
+<ul>You can keyframe the threshold values if you need different sensitivities for different parts of your animation. It's recommended to set the keyframe interpolation to <strong>Constant</strong>.</ul>
 
 ---
 Previous Page: ← [Add-on Preferences](./5\)-Add-on-Preferences)
