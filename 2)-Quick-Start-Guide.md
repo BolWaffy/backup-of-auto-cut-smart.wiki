@@ -30,7 +30,7 @@ Your thresholds are too low. <strong>Increase</strong> the <code>Location</code>
 </ul>
 
 > [!TIP]
-> **Pro-Tip:** To find the perfect values without guessing, see the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast) section on the Practical Tips page.
+> **Pro-Tip:** To find the perfect values without guessing, see the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) section on the Practical Tips page.
 
 ---
 
