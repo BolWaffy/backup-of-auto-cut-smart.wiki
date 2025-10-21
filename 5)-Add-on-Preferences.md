@@ -121,11 +121,11 @@ The **DEBUG** tab contains settings for verbose logging, error management, and t
 
 ### Enable Jump Detection Debug Output:
 <ul>Prints detailed information about the jump detection process to the console. This is very useful for finding the best threshold values. <br>
-See <a href="./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast">Find Thresholds Fast</a> for more information.</ul>
+See <a href="./6)-Practical-Tips-&-Troubleshooting#find-thresholds-fast">Find Thresholds Fast</a> for more information.</ul>
 
 ### FATAL Error Reporting:
 <ul>If the add-on crashes, a window will prompt you to submit a bug report to the add-on's GitHub issue tracker. <br>
-See <a href="./8\)-Appendix-Developer-&-Debug#sending-diagnostic-reports">Sending Diagnostic Reports</a> for more information on <strong>Error Reporting</strong>.</ul>
+See <a href="./8)-Appendix-Developer-&-Debug#sending-diagnostic-reports">Sending Diagnostic Reports</a> for more information on <strong>Error Reporting</strong>.</ul>
 
 <br clear="right">
 
