@@ -1,7 +1,7 @@
 This section is for advanced users who want to access hidden settings or help with debugging.
 # Developer Secret Mode
 
-These advanced settings are hidden by default and can only be accessed when Blender’s global debug property, bpy.app.debug_value, is set to **20000**.
+These advanced settings are hidden by default and can only be accessed when Blender’s global debug property `bpy.app.debug_value` is set to **20000**.
 
 ### Developer Mode
 To access hidden developer settings, enable Blender’s debug mode.
@@ -28,7 +28,7 @@ These control performance diagnostics and logging options.
 
 ### Profiler Data
 
-The add-on’s internal learning system stores dynamic performance data in a local configuration file named `camera_split_learning.json`. This file helps improve the accuracy of the progress bar over time.
+The add-on’s internal learning system stores dynamic performance data in a local configuration file named `auto_cutsmart_learning.json`. This file helps improve the accuracy of the progress bar over time.
 
 ### Sending Diagnostic Reports
 
