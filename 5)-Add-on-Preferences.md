@@ -97,7 +97,7 @@ The add-on learns from past runs to make the progress bar more accurate.
 
 
 The add-on processes your animation in small chunks to prevent Blender from freezing or crashing.<br>
-See [The 10-Stage Internal System (Progress Bar)](./7\)-Advanced-How-The-Split-Works#3-the-10-stage-internal-system-progress-bar) for further information about **buffering**.
+See [The 10-Stage Internal System (Progress Bar)](./7\)-How-The-Split-Works#the-10-stage-process) for further information about **buffering**.
 
 ### Stage # Buffer:
 
