@@ -83,7 +83,7 @@ Your thresholds are likely <strong>too low</strong>, making the addon too sensit
 </ul>
 
 > [!TIP]
-> Enable `Jump Detection Debug Output` to see the per-frame difference values. This will help you find the optimal thresholds more quickly, without trial and error. See [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#3-find-thresholds-fast) for details.
+> Enable `Jump Detection Debug Output` to see the per-frame difference values. This will help you find the optimal thresholds more quickly, without trial and error. See [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) for details.
 <br clear="right">
 
 ## Advanced Camera Thresholds
