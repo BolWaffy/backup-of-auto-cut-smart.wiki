@@ -4,7 +4,7 @@
 <ul> You need the <code>AutoCutSmart.zip</code> file. <strong>Do not unzip it.</strong> Blender installs directly from the <code>.zip</code> file. </ul>
 
 ### **• Blender Version:**  
-<ul> The addon is compatible with <strong><code>Blender 3.2 - 4.2</code></strong>.
+<ul> The addon is compatible with <strong><code>Blender 3.3 - 4.2</code></strong>.
 <br>
 Currently working on making the addon compatible with Blender 4.3+</ul>
 
