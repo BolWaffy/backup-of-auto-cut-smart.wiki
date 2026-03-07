@@ -32,8 +32,8 @@ You can also watch the [Full Walkthrough Tutorial on YouTube](https://youtu.be/0
 
 The addon automates three main steps:
 
-1.  **Detects Jumps:** It scans your animation to find frames where the camera moves or rotates more than a certain amount.
-2.  **Splits Animation:** It duplicates your camera (into "Camera A" and "Camera B") and divides the animation between them.
+1.  **Detects Jumps:** It deeply scans your animation (evaluating local keyframes, world-space constraints, drivers, and parents) to find exact frames where the camera moves or rotates more than your set threshold.
+2.  **Splits Animation:** It duplicates your camera (into "Camera A" and "Camera B") and divides the baked animation segments between them.
 3.  **Switches Cameras:** It adds markers to your timeline that automatically switch between Camera A and Camera B at the exact moment of the cut. This creates a clean, motion-blur-free transition.
 
 ---
