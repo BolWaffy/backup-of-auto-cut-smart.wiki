@@ -4,7 +4,7 @@
 
 **Location:** &nbsp; `Edit ‣ Preferences ‣ Add-ons ‣ Auto CutSmart – Seamless JumpCuts`
 
-Here, you can control the addon's global settings and performance.
+Here, you can control the addon's global settings, customize the UI dashboard, and performance options.
 
 <br clear="right">
 
@@ -13,7 +13,7 @@ Here, you can control the addon's global settings and performance.
 
 <img alt="Preferences-Misc BLANK" src="https://github.com/user-attachments/assets/7639a07d-776a-4757-b24c-287e1d2e4585" align="right" width="50%">
 
-The **MISC** tab covers the add-on’s core functionality, scene interaction, and progress bar learning options.
+The **MISC** tab covers the add-on's core functionality, scene interaction, and progress bar learning options.
 
 <br clear="right">
 
@@ -112,6 +112,25 @@ Controls the size of these chunks, determined by various factors such as frames,
 
 ---
 
+# Inspector Dashboard Tab
+This tab allows you to customize the visual ASCII bar and Quick Key buttons found inside the Threshold Inspector.
+
+### Visual Bar Mode:
+Controls how the ASCII bar visually represents your threshold data:
+<ul>
+<strong>- Standard:</strong> Bar fills up left-to-right from 0 to Threshold.<br>
+<strong>- Fixed Range:</strong> Bar represents a fixed numerical range. The threshold line moves dynamically.<br>
+<strong>- Percentage Split:</strong> Threshold is locked at a specific percentage point in the bar. The left side is "Safe", and the right side represents the "Over" amount.
+</ul>
+
+### Text Position:
+<ul>Choose where the numeric threshold values appear relative to the ASCII bar (Inline, Above, or Below).</ul>
+
+### Quick Key Margin:
+<ul>Sets a buffer percentage (default 5%) applied when using the "Split Here" or "Ignore" buttons. This ensures the newly created threshold comfortably covers or excludes the selected jump value.</ul>
+
+---
+
 # Debug Options Tab
 The **DEBUG** tab contains settings for verbose logging, error management, and tools useful for development and troubleshooting.
 
@@ -120,8 +139,7 @@ The **DEBUG** tab contains settings for verbose logging, error management, and t
 <img alt="Preferences-Debug BLANK" src="https://github.com/user-attachments/assets/79a27d85-ae9b-48f5-a565-02f5b5e24913" align="right" width="50%">
 
 ### Enable Jump Detection Debug Output:
-<ul>Prints detailed information about the jump detection process to the console. This is very useful for finding the best threshold values. <br>
-See <a href="./6)-Practical-Tips-&-Troubleshooting#find-thresholds-fast">Find Thresholds Fast</a> for more information.</ul>
+<ul>Prints extremely detailed console information about the jump detection process. Used only for deep, manual diagnostics.
 
 ### FATAL Error Reporting:
 <ul>If the add-on crashes, a window will prompt you to submit a bug report to the add-on's GitHub issue tracker. <br>
