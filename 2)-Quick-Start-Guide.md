@@ -4,8 +4,8 @@ Follow these four steps to create a seamless jump cut.
 
 | Step | Notes |
 | :--- | :--- |
-| **1) Select Camera** | Choose the animated camera you want to render with the motion blur fix applied. |
-| **2) Review Thresholds** | Go to `Properties ‣ Camera Data (Green Icon) ‣ Auto CutSmart ‣ Jump Cut Detection Sensitivity`. The default **Location**, **Rotation**, and **Lens** thresholds typically work well. |
+| **1) Select Camera** | Choose the animated camera you want to render with the motion blur fix applied.<br>(Constraints and parent objects are natively supported!) |
+| **2) Review Thresholds** | Go to `Properties ‣ Camera Data (Green Icon) ‣ Auto CutSmart ‣ Jump Cut Detection Dashboard`. The default **Location**, **Rotation**, and **Lens** thresholds typically work well. |
 | **3) Run The Split** | Click the `Split Animation of: [Camera Name]` button. The addon will create two new cameras (e.g., `Camera.A`, `Camera.B`) and add markers to your timeline. |
 | **4) Verify Markers** | Check the new camera markers in your timeline to verify they line up with your jump cuts. |
 
@@ -30,7 +30,7 @@ Your thresholds are too low. <strong>Increase</strong> the <code>Location</code>
 </ul>
 
 > [!TIP]
-> **Pro-Tip:** To find the perfect values without guessing, see the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) section on the Practical Tips page.
+> **Pro-Tip:**  Don't guess your thresholds! Use the built-in **Threshold Inspector Dashboard** and click **Run Analysis** to instantly see visual readouts of every cut, along with one-click buttons to fix missed or false jumps. See the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) section for details.
 
 ---
 
