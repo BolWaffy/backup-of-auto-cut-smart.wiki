@@ -1,13 +1,13 @@
 This section is for advanced users who want to access hidden settings or help with debugging.
 # Developer Secret Mode
 
-These advanced settings are hidden by default and can only be accessed when Blender’s global debug property `bpy.app.debug_value` is set to **20000**.
+These advanced settings are hidden by default and can only be accessed when Blender’s global debug property `bpy.app.debug_value` is set to **-10**.
 
 ### Developer Mode
 To access hidden developer settings, enable Blender’s debug mode.
 
 1.  Open Blender's **Python Console** (in the *Scripting* workspace).
-2.  Run this code: `bpy.app.debug_value = 20000`
+2.  Run this code: `bpy.app.debug_value = -10`
 
 > [!WARNING]
 > `bpy.app.debug_value` is a **global setting**. Once enabled, it may affect other parts of Blender. Remember to set it back to `0` when you are finished: `bpy.app.debug_value = 0`.
