@@ -30,7 +30,7 @@ Your thresholds are too low. <strong>Increase</strong> the <code>Location</code>
 </ul>
 
 > [!TIP]
-> **Pro-Tip:**  Don't guess your thresholds! Use the built-in **Threshold Inspector Dashboard** and click **Run Analysis** to instantly see visual readouts of every cut, along with one-click buttons to fix missed or false jumps. See the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) section for details.
+> **Pro-Tip:**  To find the perfect values without guessing, use the **Threshold Inspector**. See the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) section for details.
 
 ---
 
@@ -44,7 +44,7 @@ Sometimes, other objects in your scene can cause motion blur artifacts during a 
 This option automates the keyframing of the scene's motion blur position value. However, there are a few things to be aware of:
 
 > [!IMPORTANT]
-> This feature only works in **Blender 4.2 or newer** with the **Eevee** engine. 
+> This feature only works in **Blender 4.2 or newer** with the **Eevee** engine.<br> 
 > For older versions, you'll need to use the **Cycles** render engine.
 > <br><br>
 > When using **Cycles**, there are a few caveats. See [Custom Render Panel](./4\)-Custom-Render-Panel) for details.
