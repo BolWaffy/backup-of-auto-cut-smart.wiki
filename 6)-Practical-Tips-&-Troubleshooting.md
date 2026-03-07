@@ -5,13 +5,13 @@ Here are solutions to common problems you might encounter.
 
 **Problem:** The add-on is splitting at the wrong moments or missing cuts.
 
-**Solution:** Adjust the `Jump Cut Detection Sensitivity` in the [Main Settings UI](./3\)-Main-Settings-and-UI#jump-cut-detection-sensitivity).
+**Solution:** Use the 'Threshold Inspector' to visualize exactly what the addon sees.
 
-* **Too many jumps?** **Increase** the `Location` and/or `Rotation` thresholds slightly.
-* **Missed jumps?** **Decrease** the thresholds slightly.
+* **Too many jumps?** Open the Inspector, find a frame that falsely split, and click the **Ignore (Keyframe Safe)** button to automatically raise the threshold.
+* **Missed jumps?** Open the Inspector, find the frame that was missed, and click the **Split Here (Keyframe Jump)** button to automatically lower the threshold.
 
 > [!TIP]
-> **Pro-Tip:** Use the `Jump Detection Debug Output` in the [Add-on Preferences](./5\)-Add-on-Preferences#enable-jump-detection-debug-output) to find the exact values you need. See the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) section below.
+> **Pro-Tip:** See the [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) section below for a detailed walkthrough of the Dashboard.
 
 ## 2. Blender Freezes or Crashes During Operation
 
@@ -70,34 +70,38 @@ Here are solutions to common problems you might encounter.
 
 ## Find Thresholds Fast
 
-This is the best way to find the perfect threshold values for the camera split operation.
+The **Threshold Inspector Dashboard** is the absolute best way to find perfect threshold values without guessing. It analyzes your camera's movement and allows you to adjust cut sensitivity visually.
 
-### Step:
+### Step-by-Step Guide:
 
-1.  Go to the `Add-ons Preferences > DEBUG Options`.
-2.  Enable `Enable Jump Detection Debug Output`.
-3.  Set the `Log Print Method` to **Info Panel**
-4.  Run the split operation.
-5.  Open the **Info Editor** (in the _Scripting_ workspace). You will see a detailed log of every evaluated frame, including the exact `Location` and `Rotation` difference.
-6.  Use these values to set your thresholds.
+1. Go to the `Jump Cut Detection Dashboard` in the main Add-on panel.
+2. Expand the `Threshold Inspector` section.
+3. Click `Run Analysis`. The add-on will scan your entire timeline and populate the list.
+4. Select any frame from the list to open its **Visual Inspector Card**.
+5. The **Bar** visually represents your camera's movement difference compared to your current threshold line.
+6. **Fix it instantly:**
+   * If a frame is marked as *Safe* but you want it to be a cut, click the `Split Here` **(Keyframe Jump)** button.
+   * If a frame is marked as *Jump Detected* but it's just a fast, smooth camera pan, click the `Ignore` **(Keyframe Safe)** button.
 
-You can also click `Reprint Stored Logs` in the preferences to see the log from the last run again.
+### How Quick Actions Work:
+The `Split Here` and `Ignore` buttons automatically calculate the perfect threshold for that exact frame and insert a **Constant Keyframe** onto your threshold settings. This means your thresholds can dynamically adapt to different camera speeds throughout your shot, allowing a high threshold during an action sequence and a low threshold during a quiet moment!
 
-### Interpreting Debug Output:
+> [!TIP]
+> Enable **Ghost Markers** (the small ghost icon above the list) to overlay vertical red lines on your Timeline and Dope Sheet. These update in real-time as you click "Split Here" or "Ignore", letting you preview exactly where your cuts will happen *before* running the full operation!
 
-The reprinted logs will show all the evaluated keyframes. The leading symbols will tell you if the evaluated keyframe was considered a Jump frame or not:
 
+### Interpreting Output:
+
+TODO
+
+REDO BELLOW
 | Symbol Pattern | Interpretation |
 | :---- | :---- |
 | `■ == [Frame: #] == ■` | Keyframe is considered a **Jump frame**. |
 | `○ xx [Frame: #] xx ○` | Keyframe is considered **NOT** a Jump Frame. |
 
-#### Example Log Output:  
-***System Console:** (may look different depending on Operating System)*
-
-| System Console | Info Editor |
-| ----- | ----- |
-| ![System Output](https://github.com/user-attachments/assets/8828401b-6bc9-46a1-884c-52fd8f7f0ff6) | <img alt="Info Editor Output" src="https://github.com/user-attachments/assets/acf74879-ca51-4992-b119-35802ce0e34c" align="top" style="vertical-align: top;"> |
+#### Example: 
+TODO
 
 ## Other Tips
 
