@@ -6,7 +6,9 @@ This page explains the basic process behind the **Auto CutSmart Addon**, includi
 
 # How Jump Cuts Are Detected
 
-The add-on compares each frame of your animation to the one right before it. If the change in the camera's **location, rotation, lens value**, or other threshold properties is greater than the **threshold** you set, it marks that frame as a jump cut.
+The add-on uses a custom **Smart Dependency Tracer** to locate all meaningful keyframes in your camera's animation. Instead of blindly checking every single frame, it maps out the camera's hierarchy, looking at local keyframes, parent objects, and active constraints. 
+
+It then compares the camera's world matrix at these frames to the frame right before them. If the change in the camera's **location, rotation, lens value**, or other threshold properties is greater than your **threshold**, it marks that frame as a jump cut.
 
 <img alt="Adjacent Frames" src="https://github.com/user-attachments/assets/16b34b58-42be-44e1-a2a0-99835f159410" align="right" width="85%">
 
@@ -60,16 +62,16 @@ The add-on runs in 10 small stages. This is what allows it to have a progress ba
 
 | Stage | Buffer Item | Description |
 | :---- | :---- | :---- |
-| Stage 0: Initialization | N/A | Collects scene context, active camera, and all animation paths (**F-curves**). |
+| Stage 0: Initialization | N/A | Collects scene context, animation paths, and prepares static or **animated thresholds**. |
 | Stage 1: Clear Existing Data | Number of Special Camera Timeline Markers | Removes conflicting data from previous runs (old cameras, markers). |
-| Stage 2: Duplicating Cameras | Number of Camera Children objects to duplicate | Creates the two identical copies of your original camera and copies any child objects. |
-| Stage 3: Analyzing and Detect Jumps | Number of keyframes | Scans the animation to find the exact frames where a **jump cut** occurs, based on your thresholds. |
-| Stage 4: Sample & Convert Keyframes | Number of F-curves | The original animation is copied to a temporary camera and baked to a keyframe on every frame to ensure the split animation matches the original exactly. |
+| Stage 2: Duplicating Cameras | Number of Camera Children objects to duplicate | Creates copies of your original camera. *If your camera uses parents, constraints, or drivers, it isolates and fast-bakes the world-space motion.* |
+| Stage 3: Analyzing and Detect Jumps | Number of keyframes | Scans the meaningful keyframes gathered by the **Smart Tracer** to find exact jump cuts based on your thresholds. |
+| Stage 4: Sample & Convert Keyframes | Number of F-curves | Bakes the original animation to a temporary camera to ensure the split matches exactly. *Applies **F-Curve Decimation** here if enabled.* |
 | Stage 5: Split and Assign Chunks | Number of F-curves | Cuts the baked animation at every jump cut and alternates assignment between Camera A and Camera B. |
-| Stage 6: Modifying F-curves | Number of split segments | Adds **Constant keys** at the cut frames on the new cameras to force a sharp, motion-blur-free transition. |
+| Stage 6: Modifying F-curves | Number of split segments | Adds **Constant keys** and padding at the cut frames on the new cameras to force a sharp, motion-blur-free transition. |
 | Stage 7: Add Timeline Markers | Number of split segments | Places the special **Camera Switch Markers** on the timeline. |
-| Stage 8: Set Scene Motion Blur Keyframes (Conditional) | Number of split segments | *Conditionally* adds keyframes to the scene's **Motion Blur Position** settings (if enabled in preferences). |
-| Stage 9: Cleanup and Restore | N/A | Removes the temporary camera, restores the scene context, converts keyframes to the final desired format, and updates the internal **learning data**. |
+| Stage 8: Set Scene Motion Blur Keyframes | Number of split segments | *Conditionally* adds keyframes to the scene's **Motion Blur Position** settings (if enabled in preferences). |
+| Stage 9: Cleanup and Restore | N/A | Removes temporary data, updates learning system, and *optimizes the final curves into samples (if 'Keep Bake Frames' is disabled).* |
 
 ---
 
