@@ -40,7 +40,7 @@ After the process is complete, this area shows how many jump cuts were detected.
 
 ---
 
-# Jump Cut Detection Sensitivity
+# Jump Cut Detection Dashboard
 
 <img alt="MAIN UI-THRESHOLDS main" src="https://github.com/user-attachments/assets/2b686018-27c3-400e-8d17-a354f459656d" align="right" width="50%">
 
@@ -61,29 +61,29 @@ The minimum angle the camera must rotate.
 The minimum change in focal length.
 </ul>
 
-### Ortho Scale
+## 🔍 Threshold Inspector & Quick Keys
+
+This interactive section replaces tedious guesswork. It allows you to visually analyze the camera's animation frame-by-frame and instantly fine-tune your jump cuts.
+
+### Run Analysis & Results List
 <ul>
-The minimum change for orthographic cameras.
+Click <strong>Run Analysis</strong> to scan your animation. The list will populate with all evaluated frames, showing which ones triggered a "Jump Detected" and which are "Safe". You can filter this list to find your problematic frame faster.
 </ul>
 
-## ⚠️ Common Issues with Thresholds
-
-**If the addon misses a jump cut:**  
+### Visual Inspector
 <ul>
-Your thresholds are likely <strong>too high</strong>.
-<br>
-<strong>Decrease</strong> the relevant threshold slightly.
+Select a frame from the list to view its details. The visual card displays a <strong>Bar</strong> showing exactly what triggered/what property was evaluated to the threshold limit.
 </ul>
 
-**If the addon splits at undesirable movement (false positive):**
+### Quick Actions & Ghost Markers
 <ul>
-Your thresholds are likely <strong>too low</strong>, making the addon too sensitive.
-<br>
-<strong>Increase</strong> the relevant threshold slightly.
+<strong>- Split Here / Ignore:</strong> Instantly adjust and keyframe the threshold for a specific frame with one click to force a cut or ignore safe movement.<br>
+<strong>- Ghost Markers:</strong> Toggle the ghost icon to display vertical red lines directly in your Timeline/Dopesheet, giving you a clear visual preview of where cuts are detected.
 </ul>
 
 > [!TIP]
-> Enable `Jump Detection Debug Output` to see the per-frame difference values. This will help you find the optimal thresholds more quickly, without trial and error. See [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast) for details.
+> To learn how to use this tool effectively, see [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast).
+
 <br clear="right">
 
 ## Advanced Camera Thresholds
