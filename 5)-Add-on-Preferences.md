@@ -4,7 +4,7 @@
 
 **Location:** &nbsp; `Edit ‣ Preferences ‣ Add-ons ‣ Auto CutSmart – Seamless JumpCuts`
 
-Here, you can control the addon's global settings, customize the UI dashboard, and performance options.
+Here, you can control the addon's global settings, adjust UI elements, and manage performance profiles.
 
 <br clear="right">
 
@@ -112,22 +112,21 @@ Controls the size of these chunks, determined by various factors such as frames,
 
 ---
 
-# Inspector Dashboard Tab
-This tab allows you to customize the visual ASCII bar and Quick Key buttons found inside the Threshold Inspector.
+# Inspector Dashboard Tab:
 
-### Visual Bar Mode:
-Controls how the ASCII bar visually represents your threshold data:
-<ul>
-<strong>- Standard:</strong> Bar fills up left-to-right from 0 to Threshold.<br>
-<strong>- Fixed Range:</strong> Bar represents a fixed numerical range. The threshold line moves dynamically.<br>
-<strong>- Percentage Split:</strong> Threshold is locked at a specific percentage point in the bar. The left side is "Safe", and the right side represents the "Over" amount.
-</ul>
+The **INSPECTOR DASHBOARD** tab allows you to customize the visual ASCII bar and behavior of the **Threshold Inspector Dashboard** (located in the Camera Properties). 
 
 ### Text Position:
-<ul>Choose where the numeric threshold values appear relative to the ASCII bar (Inline, Above, or Below).</ul>
+<ul>Controls where the numerical values (Difference / Threshold) sit in relation to the dynamic ASCII bar on the visual data card. You can choose <strong>Inline</strong>, <strong>Above</strong>, or <strong>Below</strong>.</ul>
+
+### Visual Bar Mode:
+<ul>Changes how the ASCII bar graphs your camera data: <br><br>
+<strong>- Standard (0 to Threshold):</strong> The bar fills up left-to-right toward the Threshold limit. <br>
+<strong>- Fixed Range:</strong> The bar represents a fixed numerical range (e.g., 0 to 10). The threshold limit is represented as a moving line inside the bar. <br>
+<strong>- Percentage Split:</strong> The threshold limit is locked at a specific percentage of the UI width (e.g., 60%). The left side is "Safe" and fills up to the threshold line, and the right side of the line represents the "Over" amount.</ul>
 
 ### Quick Key Margin:
-<ul>Sets a buffer percentage (default 5%) applied when using the "Split Here" or "Ignore" buttons. This ensures the newly created threshold comfortably covers or excludes the selected jump value.</ul>
+<ul>When clicking the "Split Here" or "Ignore" Quick Action buttons on the Inspector Card, this determines the extra buffer percentage added to the new threshold. (e.g., a 5% margin ensures the new limit safely clears the frame's exact difference value).</ul>
 
 ---
 
@@ -138,8 +137,6 @@ The **DEBUG** tab contains settings for verbose logging, error management, and t
 
 <img alt="Preferences-Debug BLANK" src="https://github.com/user-attachments/assets/79a27d85-ae9b-48f5-a565-02f5b5e24913" align="right" width="50%">
 
-### Enable Jump Detection Debug Output:
-<ul>Prints extremely detailed console information about the jump detection process. Used only for deep, manual diagnostics.
 
 ### FATAL Error Reporting:
 <ul>If the add-on crashes, a window will prompt you to submit a bug report to the add-on's GitHub issue tracker. <br>
@@ -162,7 +159,7 @@ See <a href="./8)-Appendix-Developer-&-Debug#sending-diagnostic-reports">Sending
 > The **Info Panel** is recommended for most users. The logs will appear in Blender’s Info Editor (found under the Scripting interface).
 
 ### Reprint Stored Logs:
-<ul>Reprints the logs stored from the start of the last <strong>camera split</strong> operation.</ul>
+<ul>Reprints the logs stored from the start of the last <strong>camera split</strong> operation based on your Verbosity Levels.</ul>
 
 ---
 
