@@ -70,24 +70,24 @@ Here are solutions to common problems you might encounter.
 
 ## Find Thresholds Fast
 
-The **Threshold Inspector Dashboard** is the absolute best way to find perfect threshold values without guessing. It analyzes your camera's movement and allows you to adjust cut sensitivity visually.
+This is the fastest, most precise way to find perfect threshold values without the headache of trial and error. The add-on features a built-in **Threshold Inspector** that graphs your camera's movement and allows you to auto-adjust thresholds with a single click.
 
-### Step-by-Step Guide:
+1. **Open the Inspector:** Go to the `Jump Cut Detection Dashboard` in the main Add-on panel and expand the `Threshold Inspector` section.
+2. **Run Analysis:** Click the `Run Analysis` button. The add-on will scan your entire animation and populate the list with every evaluated frame movement.
+3. **Review the Cuts:** Scroll through the list. Frames with a warning icon (⚠️) are currently exceeding the threshold limit and will be treated as jump cuts. Frames with a safe icon are ignored.
+4. **Use Quick Actions:** Click on a frame in the list to reveal its **Visual Data Card** (an ASCII bar graphing the camera's movement difference compared to the threshold limit). 
+   * If a frame is marked as *Safe* (missed a cut) but you want it to be a cut, click the `Split Here` button. The threshold value will automatically lower below the difference value and insert a keyframe.
+   * If a frame is marked as *Jump Detected* but it shouldn't be (a false positive), click the `Ignore` button. The threshold value will automatically rise above the difference value and insert a keyframe.
 
-1. Go to the `Jump Cut Detection Dashboard` in the main Add-on panel.
-2. Expand the `Threshold Inspector` section.
-3. Click `Run Analysis`. The add-on will scan your entire timeline and populate the list.
-4. Select any frame from the list to open its **Visual Inspector Card**.
-5. The **Bar** visually represents your camera's movement difference compared to your current threshold line.
-6. **Fix it instantly:**
-   * If a frame is marked as *Safe* but you want it to be a cut, click the `Split Here` **(Keyframe Jump)** button.
-   * If a frame is marked as *Jump Detected* but it's just a fast, smooth camera pan, click the `Ignore` **(Keyframe Safe)** button.
 
 ### How Quick Actions Work:
 The `Split Here` and `Ignore` buttons automatically calculate the perfect threshold for that exact frame and insert a **Constant Keyframe** onto your threshold settings. This means your thresholds can dynamically adapt to different camera speeds throughout your shot, allowing a high threshold during an action sequence and a low threshold during a quiet moment!
 
 > [!TIP]
-> Enable **Ghost Markers** (the small ghost icon above the list) to overlay vertical red lines on your Timeline and Dope Sheet. These update in real-time as you click "Split Here" or "Ignore", letting you preview exactly where your cuts will happen *before* running the full operation!
+> Enable `Ghost Markers` (the small ghost icon above the list) to overlay vertical red lines on your Timeline and Dope Sheet. These updates in real-time as you click "Split Here" or "Ignore", letting you preview exactly where your cuts will happen *before* running the full operation.
+
+> [!TIP]
+> Enable `Sync to Timeline` in the Inspector. Now, whenever you scrub through your scene's timeline, the selected frame in the Inspector will automatically jump to that.
 
 
 ### Interpreting Output:
@@ -100,8 +100,6 @@ REDO BELLOW
 | `■ == [Frame: #] == ■` | Keyframe is considered a **Jump frame**. |
 | `○ xx [Frame: #] xx ○` | Keyframe is considered **NOT** a Jump Frame. |
 
-#### Example: 
-TODO
 
 ## Other Tips
 
