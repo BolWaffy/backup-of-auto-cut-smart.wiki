@@ -4,9 +4,7 @@
 <ul> You need the <code>AutoCutSmart.zip</code> file. <strong>Do not unzip it.</strong> Blender installs directly from the <code>.zip</code> file. </ul>
 
 ### **• Blender Version:**  
-<ul> The addon is compatible with <strong><code>Blender 3.3 - 4.2</code></strong>.
-<br>
-Currently working on making the addon compatible with Blender 4.3+</ul>
+<ul> The addon is compatible with <strong><code>Blender 2.8+</code></strong>.
 
 <br>
 
@@ -16,7 +14,7 @@ Currently working on making the addon compatible with Blender 4.3+</ul>
 
 **2.** &nbsp; Click `Install From Disk` and navigate to where you saved `AutoCutSmart.zip`.
 
-**3.** &nbsp; Select the file and click `Install from Disk`..
+**3.** &nbsp; Select the file and click `Install from Disk`.
 
 **4.** &nbsp; The addon will now appear in your list. **Check the box** to enable it.
 
