@@ -22,7 +22,7 @@ These control performance diagnostics and logging options.
 | **Show Stage Weights** | Misc Tab | Displays the dynamically calculated estimate of how much time each processing stage will take. Useful for performance diagnosis. |
 | **Only Record Run Statistics** | Misc Tab | Records run data for the learning system **without** recalculating the heavy internal coefficients, improving performance during testing. |
 | **Number of animation step iteration** | Misc Tab | Controls how many animation frame updates are forced to estimate the scene's complexity (redraw time) for the profiler. Higher values increase accuracy but add a small initial delay. |
-| **Verbose Logging Levels** | Debug Tab | Toggles detailed logs for debugging. <br>**Level 1:** Basic logs.<br> **Level 2:** Full logs for deep debugging. |
+| **Verbose Logging Levels** | Debug Tab | Toggles detailed logs for debugging. <br>**Level 1:** Basic logs.<br> **Level 2:** Full logs for deep debugging.<br> **Dependency Tracer Logging:** Raw dependency tracer evaluation logic log (useful for tracking exactly where driver and constraint keyframes are sourced) |
 
 # Extra
 
