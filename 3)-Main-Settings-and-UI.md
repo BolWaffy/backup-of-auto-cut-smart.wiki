@@ -34,7 +34,7 @@ Shows the progress of the operation.
 <img alt="MAIN UI-COMPLETE" src="https://github.com/user-attachments/assets/28c79201-9693-4c23-a91c-04625a4d2807" align="right" width="50%">
 
 ### **Results**
-After the process is complete, this area shows how many jump cuts were detected.
+After the process is complete, this area shows the number of jump cuts detected.
 
 <br clear="right">
 
@@ -44,7 +44,7 @@ After the process is complete, this area shows how many jump cuts were detected.
 
 <img alt="MAIN UI-THRESHOLDS main" src="https://github.com/user-attachments/assets/2b686018-27c3-400e-8d17-a354f459656d" align="right" width="50%">
 
-This section contains the most important settings for jump cut detection. These values determine how much the camera must move or change before the addon registers a "jump cut."
+This section contains the most important settings for jump cut detection, alongside the interactive Inspector. These values determine how much the camera must move or change before the addon registers a "jump cut."
 
 ### Location
 <ul>
@@ -61,25 +61,33 @@ The minimum angle the camera must rotate.
 The minimum change in focal length.
 </ul>
 
-## 🔍 Threshold Inspector & Quick Keys
+## 🔍 Threshold Inspector
 
-This interactive section replaces tedious guesswork. It allows you to visually analyze the camera's animation frame-by-frame and instantly fine-tune your jump cuts.
+The Threshold Inspector is a built-in tool that evaluates your animation and shows you exactly what the camera is doing frame-by-frame, making it incredibly easy to dial in the perfect threshold settings without guesswork.
 
-### Run Analysis & Results List
-<ul>
-Click <strong>Run Analysis</strong> to scan your animation. The list will populate with all evaluated frames, showing which ones triggered a "Jump Detected" and which are "Safe". You can filter this list to find your problematic frame faster.
-</ul>
+### Sync to Timeline
+<ul>When enabled, playing or scrubbing through your timeline will automatically select the matching frame inside the Inspector list.</ul>
 
-### Visual Inspector
-<ul>
-Select a frame from the list to view its details. The visual card displays a <strong>Bar</strong> showing exactly what triggered/what property was evaluated to the threshold limit.
-</ul>
+### Show Jump Markers (Visual Only)
+<ul>Displays vertical red "ghost" lines directly inside your Dope Sheet and Timeline at the detected jump frames so you can visually preview and verify where cuts are detected before actually running the split operation.</ul>
 
-### Quick Actions & Ghost Markers
-<ul>
-<strong>- Split Here / Ignore:</strong> Instantly adjust and keyframe the threshold for a specific frame with one click to force a cut or ignore safe movement.<br>
-<strong>- Ghost Markers:</strong> Toggle the ghost icon to display vertical red lines directly in your Timeline/Dopesheet, giving you a clear visual preview of where cuts are detected.
-</ul>
+### Filter
+<ul>Filters the evaluated list below to show <strong>All Frames</strong>, <strong>Jumps Only</strong>, or <strong>Safe Frames</strong>.</ul>
+
+### Run Analysis & Clear Results
+<ul><strong>Run Analysis:</strong> Scans the camera's entire animation range and calculates the movement difference between every evaluated frame, populating the list. <br>
+<strong>Clear Results:</strong> Clears the list.</ul>
+
+### Visual Data Card (ASCII Bar)
+<ul>When you click a frame in the list, a detailed visual card appears. It displays a dynamic ASCII bar that graphs the camera's movement <i>(Difference)</i> against the current threshold limit, showing you exactly what property was evaluated to the threshold value.</ul>
+
+### Quick Action Keyframe Buttons
+<ul>These buttons appear on the Visual Data Card and allow you to fix false positives or missed cuts instantly. <br><br>
+<strong>- Split Here (Keyframe Jump):</strong> Automatically lowers the threshold and inserts a keyframe so that this specific frame becomes a registered jump cut. <br>
+<strong>- Ignore (Keyframe Safe):</strong> Automatically raises the threshold and inserts a keyframe so that this specific frame is safely ignored.</ul>
+
+<br clear="right">
+
 
 > [!TIP]
 > To learn how to use this tool effectively, see [Find Thresholds Fast](./6\)-Practical-Tips-&-Troubleshooting#find-thresholds-fast).
