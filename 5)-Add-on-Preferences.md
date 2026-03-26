@@ -114,19 +114,21 @@ Controls the size of these chunks, determined by various factors such as frames,
 
 # Inspector Dashboard Tab:
 
-The **INSPECTOR DASHBOARD** tab allows you to customize the visual ASCII bar and behavior of the **Threshold Inspector Dashboard** (located in the Camera Properties). 
+<img alt="Preferences-Inspector Dashboard BLANK" src="https://github.com/user-attachments/assets/9e7a55e8-7cca-4c1b-bcc4-2369029bda99" align="right" width="50%">
+
+The **INSPECTOR DASHBOARD** tab allows you to customize the visual data bar and behavior of the **Threshold Inspector** (located in the Camera Properties). 
 
 ### Text Position:
-<ul>Controls where the numerical values (Difference / Threshold) sit in relation to the dynamic ASCII bar on the visual data card. You can choose <strong>Inline</strong>, <strong>Above</strong>, or <strong>Below</strong>.</ul>
+<ul>Choose where the numbers (Camera Movement vs. Threshold Limit) appear next to the visual data bar: <strong>Inline</strong>, <strong>Above</strong>, or <strong>Below</strong>.</ul>
 
 ### Visual Bar Mode:
-<ul>Changes how the ASCII bar graphs your camera data: <br><br>
-<strong>- Standard (0 to Threshold):</strong> The bar fills up left-to-right toward the Threshold limit. <br>
-<strong>- Fixed Range:</strong> The bar represents a fixed numerical range (e.g., 0 to 10). The threshold limit is represented as a moving line inside the bar. <br>
-<strong>- Percentage Split:</strong> The threshold limit is locked at a specific percentage of the UI width (e.g., 60%). The left side is "Safe" and fills up to the threshold line, and the right side of the line represents the "Over" amount.</ul>
+<ul>Changes how the data bar graphs your camera's movement: <br><br>
+<strong>- Standard (0 to Threshold):</strong> The bar fills up left-to-right until it hits the threshold limit. <br>
+<strong>- Fixed Range:</strong> The bar represents a set number scale (e.g., 0 to 10), and the threshold limit moves inside it. <br>
+<strong>- Percentage Split:</strong> The threshold limit stays locked in the middle of the UI (e.g., at 60%). The left side shows safe movement, and any overflow goes to the right side.</ul>
 
 ### Quick Key Margin:
-<ul>When clicking the "Split Here" or "Ignore" Quick Action buttons on the Inspector Card, this determines the extra buffer percentage added to the new threshold. (e.g., a 5% margin ensures the new limit safely clears the frame's exact difference value).</ul>
+<ul>When you click the "Split Here" or "Ignore" buttons, the add-on adds a tiny extra buffer to the new threshold to make sure the cut works perfectly. This setting controls the size of that buffer (e.g., a 5% margin ensures the new limit safely clears the frame's exact movement).</ul>
 
 ---
 
