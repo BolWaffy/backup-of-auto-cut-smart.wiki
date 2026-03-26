@@ -67,8 +67,11 @@ The minimum change in focal length.
 
 The Threshold Inspector is a built-in tool that shows you exactly what your camera is doing frame-by-frame. It takes all the guesswork out of finding the perfect threshold settings.
 
-### Sync to Timeline
-<ul>Matches the selected frame in the list below to the current scenes frame.</ul>
+### Results Count
+<ul>Displays the total number of significant frames found during the analysis.</ul>
+
+### Sync
+<ul>Matches the selected frame in the list below to the current scene's frame.</ul>
 
 ### Show Jump Markers (Visual Only)
 <ul>Draws red lines directly in your Timeline and Dope Sheet so you can preview where cuts will happen <i>before</i> running the split operation.</ul>
@@ -76,12 +79,17 @@ The Threshold Inspector is a built-in tool that shows you exactly what your came
 ### Filter
 <ul>Filters the list below to show <strong>All Frames</strong>, only the detected <strong>Jumps</strong>, or only the <strong>Safe Frames</strong>.</ul>
 
+### Frame List
+<ul>Displays the evaluated frames. The left side shows the frame number. The right side tells you <i>why</i> a cut was triggered (e.g., "Location", "Rotation") or simply displays "Values within threshold" if the movement was safe.</ul>
+
 ### Run Analysis & Clear Results
 <ul><strong>Run Analysis:</strong> Scans your camera's animation and lists every significant movement. <br>
 <strong>Clear Results:</strong> Clears the list.</ul>
 
 ### Visual Data Card
-<ul>When you click any frame in the list, a detailed visual card appears. A dynamic data bar will graph the camera's movement <i>(Difference)</i> against the threshold limit, showing you what properties were evaluated and their relation to the threshold limits.</ul>
+<ul>When you click any frame in the list, a detailed visual card appears.<br><br>
+<strong>- Jump to Frame (Arrow Button):</strong> Changes the scene's frame to this frame.<br>
+<strong>- ASCII Bar:</strong> A dynamic data bar will graph the camera's movement <i>(Difference)</i> against the threshold limit, showing you what properties were evaluated and their relation to the threshold limits.</ul>
 
 ### Quick Action Keyframe Buttons
 <ul>These buttons let you instantly fix false cuts or missed cuts with one click. <br><br>
