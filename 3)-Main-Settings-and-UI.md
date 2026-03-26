@@ -65,28 +65,28 @@ The minimum change in focal length.
 
 <img alt="MAIN UI-THRESHOLD INSPECTOR" src="https://github.com/user-attachments/assets/af6ef6a8-1d77-40b3-abee-9de8e3fa877d" align="right" width="50%">
 
-The Threshold Inspector is a built-in tool that evaluates your animation and shows you exactly what the camera is doing frame-by-frame, making it incredibly easy to dial in the perfect threshold settings without guesswork.
+The Threshold Inspector is a built-in tool that shows you exactly what your camera is doing frame-by-frame. It takes all the guesswork out of finding the perfect threshold settings.
 
 ### Sync to Timeline
-<ul>When enabled, playing or scrubbing through your timeline will automatically select the matching frame inside the Inspector list.</ul>
+<ul>Matches the selected frame in the list below to the current scenes frame.</ul>
 
 ### Show Jump Markers (Visual Only)
-<ul>Displays vertical red "ghost" lines directly inside your Dope Sheet and Timeline at the detected jump frames so you can visually preview and verify where cuts are detected before actually running the split operation.</ul>
+<ul>Draws red lines directly in your Timeline and Dope Sheet so you can preview where cuts will happen <i>before</i> running the split operation.</ul>
 
 ### Filter
-<ul>Filters the evaluated list below to show <strong>All Frames</strong>, <strong>Jumps Only</strong>, or <strong>Safe Frames</strong>.</ul>
+<ul>Filters the list below to show <strong>All Frames</strong>, only the detected <strong>Jumps</strong>, or only the <strong>Safe Frames</strong>.</ul>
 
 ### Run Analysis & Clear Results
-<ul><strong>Run Analysis:</strong> Scans the camera's entire animation range and calculates the movement difference between every evaluated frame, populating the list. <br>
+<ul><strong>Run Analysis:</strong> Scans your camera's animation and lists every significant movement. <br>
 <strong>Clear Results:</strong> Clears the list.</ul>
 
-### Visual Data Card (ASCII Bar)
-<ul>When you click a frame in the list, a detailed visual card appears. It displays a dynamic ASCII bar that graphs the camera's movement <i>(Difference)</i> against the current threshold limit, showing you exactly what property was evaluated to the threshold value.</ul>
+### Visual Data Card
+<ul>When you click any frame in the list, a detailed visual card appears. A dynamic data bar will graph the camera's movement <i>(Difference)</i> against the threshold limit, showing you what properties were evaluated and their relation to the threshold limits.</ul>
 
 ### Quick Action Keyframe Buttons
-<ul>These buttons appear on the Visual Data Card and allow you to fix false positives or missed cuts instantly. <br><br>
-<strong>- Split Here (Keyframe Jump):</strong> Automatically lowers the threshold and inserts a keyframe so that this specific frame becomes a registered jump cut. <br>
-<strong>- Ignore (Keyframe Safe):</strong> Automatically raises the threshold and inserts a keyframe so that this specific frame is safely ignored.</ul>
+<ul>These buttons let you instantly fix false cuts or missed cuts with one click. <br><br>
+<strong>- Split Here (Keyframe Jump):</strong> Forces a jump cut on this frame by automatically lowering your threshold limit.<br>
+<strong>- Ignore (Keyframe Safe):</strong> Prevents a jump cut on this frame by automatically raising your threshold limit.</ul>
 
 <br clear="right">
 
