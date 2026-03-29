@@ -25,7 +25,9 @@ This panel contains the primary controls for running and monitoring the jump cut
 <img alt="MAIN UI-PROGRESS" src="https://github.com/user-attachments/assets/885159f4-f46b-4621-9027-14a31c986c33" align="right" width="50%">
 
 ### **Progress Bar**
-<ul>Shows the progress of the operation.</ul>
+<ul>Shows the progress of the operation. 
+<br>
+It will display what current stage step it's currently on, what substep it's on, the current progress completion, and the estimated time left.</ul>
 
 > [!TIP]
 > 🛑 **You can press the `Esc` key to cancel.**
