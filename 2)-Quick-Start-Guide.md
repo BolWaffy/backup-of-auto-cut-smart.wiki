@@ -1,6 +1,6 @@
 # The 4-Step Workflow
 
-Follow these four steps to create a seamless jump cut.
+Follow these four steps to create seamless jump cuts.
 
 | Step | Notes |
 | :--- | :--- |
@@ -19,12 +19,12 @@ Follow these four steps to create a seamless jump cut.
 Thresholds control how sensitive the addon is to camera movement.
 
 
-**If a jump cut is missed:**  
+### If a jump cut is missed: 
 <ul>
 Your thresholds are too high. <strong>Decrease</strong> the <code>Location</code> or <code>Rotation</code> thresholds slightly.
 </ul>
 
-**If it splits at the wrong time:**
+### If it splits at the wrong time:
 <ul>
 Your thresholds are too low. <strong>Increase</strong> the <code>Location</code> or <code>Rotation</code> thresholds slightly.
 </ul>
