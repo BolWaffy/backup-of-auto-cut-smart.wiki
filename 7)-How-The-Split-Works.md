@@ -8,7 +8,7 @@ This page explains the basic process behind the **Auto CutSmart Addon**, includi
 
 The add-on uses a custom **Smart Dependency Tracer** to locate all meaningful keyframes in your camera's animation. Instead of blindly checking every single frame, it maps out the camera's hierarchy, looking at local keyframes, parent objects, and active constraints. 
 
-It then compares the camera's world matrix at these frames to the frame right before them. If the change in the camera's **location, rotation, lens value**, or other threshold properties is greater than your **threshold**, it marks that frame as a jump cut.
+It then compares the camera's world matrix at these frames to the frame right before them. If the change in the camera's **location, rotation, lens value**, or other threshold properties is greater than your **threshold limit**, it marks that frame as a jump cut.
 
 <img alt="Adjacent Frames" src="https://github.com/user-attachments/assets/16b34b58-42be-44e1-a2a0-99835f159410" align="right" width="85%">
 
@@ -24,18 +24,21 @@ It then compares the camera's world matrix at these frames to the frame right be
 Once all jump frames are found, the add-on uses them to split the original camera's animation into alternating segments between two cameras.
 
 <ul>1.  <strong>Duplicate Cameras:</strong>
-<ul>The add-on creates two copies of your original camera: (<strong>Cam A</strong> and <strong>Cam B</strong>).</ul></ul>
+<ul>The add-on creates three copies of your original camera: (<strong>Cam A</strong>, <strong>Cam B</strong>, and a <strong>Temp Cam</strong>).</ul></ul>
 
-<ul>2.  <strong>Divide Animation:</strong> 
+<ul>2.  <strong>Bake Keyframes Animation:</strong> 
+<ul>If the original camera was parented, had drivers, or used constraints, the temp camera's animation is baked to world space.</ul></ul>
+
+<ul>3.  <strong>Divide Animation:</strong> 
 <ul>The original animation is divided into segments at each jump cut.</ul></ul>
 
-<ul>3.  <strong>Assign Animation:</strong>
+<ul>4.  <strong>Assign Animation:</strong>
 <ul>The segments are assigned to the new cameras one after another (Segment 1 to Cam A, Segment 2 to Cam B, Segment 3 to Cam A, and so on).</ul></ul>
 
-<ul>4.  <strong>Padding and Constant Keys:</strong> 
+<ul>5.  <strong>Padding and Constant Keys:</strong> 
 <ul>The animation curves (<strong>F-curves</strong>) are modified right at the cut frames on the new cameras. This process causes an <strong>instant stop</strong> and switches to the first frame of the next segment, creating a <strong>clean, motion-blur-free transition</strong>.</ul></ul>
 
-<ul>5.  <strong>Add Timeline Markers: </strong> 
+<ul>6.  <strong>Add Timeline Markers: </strong> 
 <ul>Special <strong>camera markers</strong> are added to the timeline, telling Blender to switch between Cam A and Cam B at the exact moment of each cut, creating a seamless transition without motion blur artifacts.</ul>
 </ul>
 
@@ -71,7 +74,7 @@ The add-on runs in 10 small stages. This is what allows it to have a progress ba
 | Stage 6: Modifying F-curves | Number of split segments | Adds **Constant keys** and padding at the cut frames on the new cameras to force a sharp, motion-blur-free transition. |
 | Stage 7: Add Timeline Markers | Number of split segments | Places the special **Camera Switch Markers** on the timeline. |
 | Stage 8: Set Scene Motion Blur Keyframes | Number of split segments | *Conditionally* adds keyframes to the scene's **Motion Blur Position** settings (if enabled in preferences). |
-| Stage 9: Cleanup and Restore | N/A | Removes temporary data, updates learning system, and *optimizes the final curves into samples (if 'Keep Bake Frames' is disabled).* |
+| Stage 9: Cleanup and Restore | N/A | Removes temporary data, updates the learning system, and *optimizes the final curves into samples (if 'Keep Bake Frames' is disabled).* |
 
 ---
 
