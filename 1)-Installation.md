@@ -6,7 +6,7 @@
 ### **• Blender Version:**  
 <ul> The addon is compatible with <strong><code>Blender 2.8+</code></strong>.</ul>
 
-<br>
+---
 
 # Installation Steps
 
