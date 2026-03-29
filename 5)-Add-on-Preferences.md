@@ -1,8 +1,7 @@
 <img alt="Preferences-BLANK" src="https://github.com/user-attachments/assets/200aa424-95bb-4700-bc02-4197e54f3924" align="right" width="50%">
 
 
-
-**Location:** &nbsp; `Edit ‣ Preferences ‣ Add-ons ‣ Auto CutSmart – Seamless JumpCuts`
+**Menu:** &nbsp; `Edit ‣ Preferences ‣ Add-ons ‣ Auto CutSmart - Seamless JumpCuts`
 
 Here, you can control the addon's global settings, adjust UI elements, and manage performance profiles.
 
@@ -123,8 +122,8 @@ The **INSPECTOR DASHBOARD** tab allows you to customize the visual data bar and 
 
 ### Visual Bar Mode:
 <ul>Changes how the data bar graphs your camera's movement: <br><br>
-<strong>- Standard (0 to Threshold):</strong> The bar fills up left-to-right until it hits the threshold limit. <br>
-<strong>- Fixed Range:</strong> The bar represents a set number scale (e.g., 0 to 10), and the threshold limit moves inside it. <br>
+<strong>- Standard (0 to Threshold):</strong> The bar fills up left-to-right until it hits the threshold limit. <br><br>
+<strong>- Fixed Range:</strong> The bar represents a set number scale (e.g., 0 to 10), and the threshold limit moves inside it. <br><br>
 <strong>- Percentage Split:</strong> The threshold limit stays locked in the middle of the UI (e.g., at 60%). The left side shows safe movement, and any overflow goes to the right side.</ul>
 
 ### Quick Key Margin:
@@ -155,13 +154,14 @@ See <a href="./8)-Appendix-Developer-&-Debug#sending-diagnostic-reports">Sending
 
 <ul>Choose where to display the debug information.</ul>
 
-* **Info Panel _(recommended)_:** &nbsp; Logs appear in Blender’s Info Editor.
-* **Console:** &nbsp; Logs appear in the system’s console window.
-> [!TIP]
-> The **Info Panel** is recommended for most users. The logs will appear in Blender’s Info Editor (found under the Scripting interface).
+* **Info Panel:** &nbsp; Logs appear in Blender’s Info Editor.
+* **Console: _(recommended)_** &nbsp; Logs appear in the system’s console window.
 
 ### Reprint Stored Logs:
 <ul>Reprints the logs stored from the start of the last <strong>camera split</strong> operation based on your Verbosity Levels.</ul>
+
+> [!NOTE]
+> See [Developer Secret Mode](./8\)-Appendix-Developer-&-Debug#developer-secret-mode) for more information of Debug Logging
 
 ---
 
