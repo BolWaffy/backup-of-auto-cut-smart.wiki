@@ -1,23 +1,21 @@
 <img src="https://github.com/user-attachments/assets/99ea514f-bfd7-4843-ac52-dd492a02aacc" alt="Location of the Render Tool panel in the Render Properties tab" align="right" width=433px;>
 
-**Location:** &nbsp; `Properties ‣ Render Properties ‣ Auto CutSmart - Render Tool`.  
+**Menu:** &nbsp; `Properties ‣ Render Properties ‣ Auto CutSmart - Render Tool`.  
 
-This tool is primarily designed for **Cycles** users who have enabled the `Set Scene Motionblur Keyframes` feature. However, for **Eevee** users, the `Render Only Specific Frames` feature can still be useful. See **"When to use it"** under [Render Only Specific Frames](#-render-only-specific-frames) for more details.
-
+This tool is primarily designed for **Cycles** users who have enabled the `Set Scene Motionblur Keyframes` feature. However, for **Eevee** users, the `Render Only Specific Frames` feature remains useful.   
+See **"When to use it"** under [Render Only Specific Frames](#-render-only-specific-frames) for more details.
 
 <br clear="right">
 
-
 ***
 
+# Why is This Tool Needed?
 
 <img alt="Compare with Viewport" src="https://github.com/user-attachments/assets/f3a4b958-b64e-4355-a213-3a77cce24f20" align="right" width=50%>
 
-### Why is This Tool Needed?
-
 When you render an animation in Cycles, Blender checks the motion blur settings only once at the start. It ignores any changes that happen mid-animation, which can lead to motion blur artifacts at jump cuts.
 
-The **Auto CutSmart - Render Tool** forces Cycles to re-check the motion blur settings for each jump cut frame, ensuring a clean, artifact-free render.
+The **Auto CutSmart - Render Tool** forces Cycles to recheck the motion blur settings for each jump-cut frame, ensuring a clean, artifact-free render.
 
 <img alt="RENDER - Output Tab (File Format List)" src="https://github.com/user-attachments/assets/813d3cd5-08f4-48a9-8409-694133eb5c76" align="right" width=25%>
 
@@ -79,8 +77,10 @@ This section manages the list of specific jump cut frames.
 <ul>
 <strong>Generate List from Camera Markers:</strong>
 <ul>Automatically detects all jump cut markers on your timeline and adds the corresponding frames to the list.</ul>
+<br>
 <strong>Frame List:</strong>
 <ul>View, edit, add, or remove frames from the list manually.</ul>
+<br>
 <strong>Add Current Frame:</strong>
 <ul>Adds the current scene frame to the list.</ul>
 </ul>
@@ -93,6 +93,8 @@ This feature allows you to quickly import/export frames to/from the frame list u
 
 * **CSV Data:** Paste a comma-separated list of frames (e.g., `10, 25, 50-60`) to quickly add them to the list.
 * **Import/Export Buttons:** Use these to populate the frame list from the text field or vice-versa.
+
+<br>
 
 <img alt="RENDER - Markers   FrameList" src="https://github.com/user-attachments/assets/dca54352-3ff7-42dc-9d80-23192cfe933b" align="top">
 
@@ -108,7 +110,7 @@ This feature allows you to quickly import/export frames to/from the frame list u
 | Run **Auto CutSmart** as usual. | Run the main **Auto CutSmart** from the Camera Properties panel. |
 | Go to the **Render Tool Panel**. | Go to the **Render** tab, expand the **Auto CutSmart \- Render Tool** panel. |
 | **Generate the Frame List**. | Click the `Generate List from Camera Markers` button. |
-| **Render the Full Animation**. | Click `Render Full Animation` button. |
+| **Render the Full Animation**. | Click the `Render Full Animation` button. |
 
 ---
 
