@@ -14,7 +14,8 @@ This panel contains the primary controls for running and monitoring the jump cut
 <img alt="MAIN UI- Camera Split Button" src="https://github.com/user-attachments/assets/9d2bf022-49db-4ec6-a60d-21d84067f833" align="right" width="50%">
 
 ### **Split Animation of: [Camera Name]**
-This is the main button to start the process. When clicked, the addon will analyze the animation, create two new cameras, and add markers to your timeline.
+<ul>This is the main button to start the process. When clicked, the addon will analyze the animation, create two new cameras, and add markers to your timeline.</ul>
+
 
 > [!NOTE]
 > This button is disabled if the selected object isn't an animated camera.
@@ -24,9 +25,10 @@ This is the main button to start the process. When clicked, the addon will analy
 <img alt="MAIN UI-PROGRESS" src="https://github.com/user-attachments/assets/885159f4-f46b-4621-9027-14a31c986c33" align="right" width="50%">
 
 ### **Progress Bar**
-Shows the progress of the operation. 
+<ul>Shows the progress of the operation.</ul>
+
 > [!TIP]
-> 🛑 **You can press `Esc` key to cancel.**
+> 🛑 **You can press the `Esc` key to cancel.**
 
 <br clear="right">
 <br>
@@ -34,7 +36,7 @@ Shows the progress of the operation.
 <img alt="MAIN UI-COMPLETE" src="https://github.com/user-attachments/assets/2d7a0993-26c9-499c-94d6-cf01cd15bb66" align="right" width="50%">
 
 ### **Results**
-After the process is complete, this area shows the number of jump cuts detected.
+<ul>After the process is complete, this area shows the number of jump cuts detected.</ul>
 
 <br clear="right">
 
@@ -44,7 +46,8 @@ After the process is complete, this area shows the number of jump cuts detected.
 
 <img alt="MAIN UI-THRESHOLDS main" src="https://github.com/user-attachments/assets/6bdc8393-4b30-4ff3-b7f6-d0be135ee5b8" align="right" width="50%">
 
-This section contains the most important settings for jump cut detection, alongside the interactive Inspector. These values determine how much the camera must move or change before the addon registers a "jump cut."
+This section contains the most important settings for jump cut detection, alongside the Threshold Inspector. These values determine how much the camera must move or change before the addon registers a "jump cut."
+
 
 ### Location
 <ul>
@@ -68,28 +71,30 @@ The minimum change in focal length.
 The Threshold Inspector is a built-in tool that shows you exactly what your camera is doing frame-by-frame. It takes all the guesswork out of finding the perfect threshold settings.
 
 ### Results Count
-<ul>Displays the total number of significant frames found during the analysis.</ul>
+<ul>Displays the total number of evaluation frames found during the analysis.</ul>
 
 ### Sync
-<ul>Matches the selected frame in the list below to the current scene's frame.</ul>
+<ul>Matches the selected frame in the frame list below to the current scene's frame.</ul>
 
 ### Show Jump Markers (Visual Only)
-<ul>Draws red lines directly in your Timeline and Dope Sheet so you can preview where cuts will happen <i>before</i> running the split operation.</ul>
+<ul>Shows (Ghost) markers as red lines in your Timeline and Dope Sheet so you can preview where cuts will happen <i>before</i> running the split operation.</ul>
 
 ### Filter
-<ul>Filters the list below to show <strong>All Frames</strong>, only the detected <strong>Jumps</strong>, or only the <strong>Safe Frames</strong>.</ul>
+<ul>Filters the frame list below to show <strong>All Frames</strong>, only the detected <strong>Jumps</strong>, or only the <strong>Safe Frames</strong>.</ul>
 
 ### Frame List
 <ul>Displays the evaluated frames. The left side shows the frame number. The right side tells you <i>why</i> a cut was triggered (e.g., "Location", "Rotation") or simply displays "Values within threshold" if the movement was safe.</ul>
 
-### Run Analysis & Clear Results
-<ul><strong>Run Analysis:</strong> Scans your camera's animation and lists every significant movement. <br>
-<strong>Clear Results:</strong> Clears the list.</ul>
+### Run Analysis
+<ul>Scans the camera's animation and populates the Frame List.</ul>
+
+### Clear Results
+<ul> Clears the Frame List.</ul>
 
 ### Visual Data Card
 <ul>When you click any frame in the list, a detailed visual card appears.<br><br>
-<strong>- Jump to Frame (Arrow Button):</strong> Changes the scene's frame to this frame.<br>
-<strong>- ASCII Bar:</strong> A dynamic data bar will graph the camera's movement <i>(Difference)</i> against the threshold limit, showing you what properties were evaluated and their relation to the threshold limits.</ul>
+<strong>- Jump to Frame (Arrow Button): </strong> <ul>Changes the scene's frame to this frame.</ul><br>
+<strong>- ASCII Bar:</strong> <ul>A dynamic data bar that graphs the camera's movement <i>(Difference)</i> against the threshold limit, showing you what properties were evaluated and their relation to the threshold limits.</ul></ul>
 
 ### Quick Action Keyframe Buttons
 <ul>These buttons let you instantly fix false cuts or missed cuts with one click. <br><br>
@@ -152,6 +157,8 @@ Choose the style used to differentiate the two duplicate cameras:
 </ul>
 
 <br clear="right">
+
+---
 
 # Interactive F-Curve Decimation
 
