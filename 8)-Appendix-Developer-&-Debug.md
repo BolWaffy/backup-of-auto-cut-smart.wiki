@@ -1,10 +1,11 @@
 This section is for advanced users who want to access hidden settings or help with debugging.
+
 # Developer Secret Mode
 
-These advanced settings are hidden by default and can only be accessed when Blender’s global debug property `bpy.app.debug_value` is set to **-10**.
+These advanced settings are hidden by default and can only be accessed when Blender's global debug property `bpy.app.debug_value` is set to **-10**.
 
 ### Developer Mode
-To access hidden developer settings, enable Blender’s debug mode.
+To access hidden developer settings, enable Blender's debug mode.
 
 1.  Open Blender's **Python Console** (in the *Scripting* workspace).
 2.  Run this code: `bpy.app.debug_value = -10`
@@ -22,13 +23,15 @@ These control performance diagnostics and logging options.
 | **Show Stage Weights** | Misc Tab | Displays the dynamically calculated estimate of how much time each processing stage will take. Useful for performance diagnosis. |
 | **Only Record Run Statistics** | Misc Tab | Records run data for the learning system **without** recalculating the heavy internal coefficients, improving performance during testing. |
 | **Number of animation step iteration** | Misc Tab | Controls how many animation frame updates are forced to estimate the scene's complexity (redraw time) for the profiler. Higher values increase accuracy but add a small initial delay. |
-| **Verbose Logging Levels** | Debug Tab | Toggles detailed logs for debugging. <br>**Level 1:** Basic logs.<br> **Level 2:** Full logs for deep debugging.<br> **Dependency Tracer Logging:** Raw dependency tracer evaluation logic log (useful for tracking exactly where driver and constraint keyframes are sourced) |
+| **Verbose Logging Levels** | Debug Tab | Toggles detailed logs in the System Console for debugging.<br> • **Level 1 (Light Verbose):** Major milestones, stage completions, and warnings.<br> • **Level 2 (High Verbose):** Deep debugging, internal step-by-step traces, and object generation logs.<br> • **Level 3 (Dependency Tracer):** Raw dependency evaluation logic (useful for tracking exact sources of driver/constraint keyframes).<br> • **Level 4 (Profiler Logging):** Outputs the exact mathematical formulas and stage weight calculations used to predict processing times. |
 
 # Extra
 
 ### Profiler Data
 
-The add-on’s internal learning system stores dynamic performance data in a local configuration file named `auto_cutsmart_learning.json`. This file helps improve the accuracy of the progress bar over time.
+The add-on's internal machine learning system stores dynamic performance data in a local configuration file named `auto_cutsmart_learning.json`. This file uses Ridge Regression and Z-Score standardization to learn how fast your specific computer processes Blender data, improving the accuracy of the progress bar over time. 
+
+When upgrading from Add-on Beta Version 0.0.1 to a newer version, the system will back up and convert the old JSON history data automatically to the newer compatible version. If you ever experience issues with the progress bar or wish to start fresh, you can use the **Reset Learning Data** button in the Preferences.
 
 ### Sending Diagnostic Reports
 
@@ -49,7 +52,7 @@ If you encounter critical errors:
 This addon is developed by **BolWaffy**. Your feedback and support are what keep development going!
 
 ### 💡 **Feedback & Issues**
-"If you encounter any issues or have feature requests, please use the official GitHub Issue Tracker to ensure your concerns are tracked."
+If you encounter any issues or have feature requests, please use the official GitHub Issue Tracker to ensure your concerns are tracked.
 
 * **Report a Bug / Suggest a Feature:** Use the official [GitHub Issue Tracker](https://github.com/BolWaffy/Automatic-Camera-Jump-Cut-Splitter/issues/new/choose).
 
