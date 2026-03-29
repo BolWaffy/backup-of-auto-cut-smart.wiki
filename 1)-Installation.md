@@ -20,7 +20,7 @@
 
 **5.** &nbsp; Click `Save Preferences` if they don't save automatically.
 
-Once enabled, you will find the addon's settings in the **Camera Properties** (the green camera icon) whenever a camera is selected. You will also find the addon’s custom render panel in the **Render** Tab.
+Once enabled, you will find the addon's settings in the **Camera Properties** (the green camera icon) whenever a camera is selected. You will also find the addon's custom render panel in the **Render** Tab.
 
 ---
 
